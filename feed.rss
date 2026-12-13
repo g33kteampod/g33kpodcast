@@ -22,7 +22,7 @@ Hablamos de software, IA, automatización y hardware. Y cuando algo nos da más 
       <itunes:name>G33K TEAM</itunes:name>
       <itunes:email>pur3g33k@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://podcast.g33k.team/podcast.png"/>
+    <itunes:image href="https://s3.nimboxsre.com/podcast-g33k/cover-33.png"/>
     <itunes:category text="Technology"/>
     <item>
       <guid isPermaLink="false">yt:video:p3JoSS39IGE</guid>
