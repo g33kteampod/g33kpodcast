@@ -1,4 +1,4 @@
-"""Descarga el feed de audio publicado en S3 y lo deja como feed.xml, solo si es válido."""
+"""Descarga el feed de audio publicado en S3 y lo deja como feed.rss (el que usa Anchor) y feed.xml, solo si es válido."""
 
 import os
 import sys
@@ -8,7 +8,11 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 SOURCE = "https://s3.nimboxsre.com/podcast-g33k/feed.xml"
-FEED = Path(__file__).resolve().parents[1] / "feed.xml"
+ROOT = Path(__file__).resolve().parents[1]
+FEED = ROOT / "feed.xml"
+FEED_RSS = ROOT / "feed.rss"
+URL_RSS = b"https://podcast.g33k.team/feed.rss"
+URL_XML = b"https://podcast.g33k.team/feed.xml"
 MIN_ITEMS = 30          # el feed de audio ya tiene bastantes más; por debajo se considera roto
 MAX_BYTES = 5_000_000
 
@@ -57,5 +61,6 @@ def write_atomic(data, path=FEED):
 if __name__ == "__main__":
     payload = fetch()
     print(f"{validate(payload)} episodios válidos")
-    write_atomic(payload)
+    write_atomic(payload, FEED_RSS)
+    write_atomic(payload.replace(URL_RSS, URL_XML), FEED)
     sys.exit(0)

@@ -11,12 +11,17 @@ Nuestro ecosistema fomenta la colaboración entre mentes creativas y analíticas
       <uri>https://www.youtube.com/channel/UCmhVhM793njn02ArOCv3yDA</uri>
     </author>
     <link>https://www.youtube.com/channel/UCmhVhM793njn02ArOCv3yDA</link>
-    <atom:link href="https://podcast.g33k.team" rel="self" type="application/rss+xml"/>
-    <language>en</language>
+    <atom:link href="https://podcast.g33k.team/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>es</language>
     <itunes:author>G33K TEAM</itunes:author>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>No</itunes:explicit>
-    <itunes:image href="https://yt3.googleusercontent.com/9gLETujVz5t4RM0mqez92uUH7agTnX1kJIYFA9lK7B4glI93lMX-zSyoqrdE-E2OnHpVE1fuYQ=s900-c-k-c0x00ffffff-no-rj"/>
+    <itunes:owner>
+      <itunes:name>G33K TEAM</itunes:name>
+      <itunes:email>pur3g33k@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://podcast.g33k.team/podcast.png"/>
+    <itunes:category text="Technology"/>
     <item>
       <guid isPermaLink="false">yt:video:p3JoSS39IGE</guid>
       <title>G33K TEAM - S2E68</title>

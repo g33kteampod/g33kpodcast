@@ -24,6 +24,7 @@ jobs:
           sparse-checkout: |
             scripts
             feed.xml
+            feed.rss
           sparse-checkout-cone-mode: false
       - name: Test and download the audio feed from S3
         run: |
@@ -33,12 +34,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- feed.xml; then
+          if git diff --quiet -- feed.xml feed.rss; then
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add feed.xml
+          git add feed.xml feed.rss
           git commit -m "chore: sync podcast episodes from YouTube"
           git push origin HEAD:main
           # Pushes from GITHUB_TOKEN don't trigger branch-based Pages builds.
