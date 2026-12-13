@@ -2,9 +2,11 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>G33K TEAM</title>
-    <description>G33KTEAM es una comunidad de profesionales y entusiastas unidos por la pasión por la tecnología, la inteligencia artificial y el desarrollo de software. Somos un punto de encuentro donde arquitectos de software, especialistas en marketing digital y expertos en IA comparten conocimientos, experiencias y recursos para impulsar la innovación tecnológica.
-Nuestro ecosistema fomenta la colaboración entre mentes creativas y analíticas, creando un espacio donde las ideas se transforman en soluciones prácticas para los desafíos tecnológicos actuales. En G33KTEAM, combinamos rigor técnico con visión estratégica, ayudando a nuestros miembros a mantenerse a la vanguardia en un mundo digital en constante evolución.
-¡Únete a G33KTEAM y forma parte de una comunidad que está redefiniendo el futuro de la tecnología
+    <description>Uno llega con un «mira lo que he probado» y los demás empezamos a hacer preguntas. Así suena G33kTeam, nuestro videopodcast de tecnología en español.
+
+¿Qué gana TypeScript al pasar su compilador a Go? ¿Cómo le pides a una IA que suene menos a anuncio de seguros? ¿Y por qué seguimos con 80 pestañas abiertas después de cambiar de navegador?
+
+Hablamos de software, IA, automatización y hardware. Y cuando algo nos da más trabajo del que nos ahorra, también lo contamos.
 </description>
     <author>
       <name>G33K TEAM</name>
@@ -56,8 +58,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=p3JoSS39IGE</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/p3JoSS39IGE.mp3" length="176222636" type="audio/mpeg"/>
-      <itunes:duration>02:02:23</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/p3JoSS39IGE.mp3" length="174805100" type="audio/mpeg"/>
+      <itunes:duration>02:01:23</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:Za7a1HJvFCo</guid>
@@ -88,8 +90,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=Za7a1HJvFCo</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/Za7a1HJvFCo.mp3" length="135278828" type="audio/mpeg"/>
-      <itunes:duration>01:33:57</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/Za7a1HJvFCo.mp3" length="133917164" type="audio/mpeg"/>
+      <itunes:duration>01:32:59</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:tSfJCFBO9TM</guid>
@@ -116,8 +118,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=tSfJCFBO9TM</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/tSfJCFBO9TM.mp3" length="134815148" type="audio/mpeg"/>
-      <itunes:duration>01:33:37</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/tSfJCFBO9TM.mp3" length="133468460" type="audio/mpeg"/>
+      <itunes:duration>01:32:41</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:DTyQhMBP3OY</guid>
@@ -141,8 +143,8 @@ También se habla de: Buffer, Decap CMS y la búsqueda de inversión para una co
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=DTyQhMBP3OY</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/DTyQhMBP3OY.mp3" length="91894508" type="audio/mpeg"/>
-      <itunes:duration>01:03:49</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/DTyQhMBP3OY.mp3" length="90532268" type="audio/mpeg"/>
+      <itunes:duration>01:02:52</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:SsLASJK_th0</guid>
@@ -166,8 +168,8 @@ También se habla de: la avalancha de startups de máquinas virtuales y una web 
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=SsLASJK_th0</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/SsLASJK_th0.mp3" length="140667884" type="audio/mpeg"/>
-      <itunes:duration>01:37:41</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/SsLASJK_th0.mp3" length="139239980" type="audio/mpeg"/>
+      <itunes:duration>01:36:41</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:r_pElD1Gs1U</guid>
@@ -195,8 +197,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 07 Nov 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=r_pElD1Gs1U</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/r_pElD1Gs1U.mp3" length="118554092" type="audio/mpeg"/>
-      <itunes:duration>01:22:20</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/r_pElD1Gs1U.mp3" length="117151532" type="audio/mpeg"/>
+      <itunes:duration>01:21:21</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:EkvBiwIIieU</guid>
@@ -221,8 +223,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 31 Oct 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=EkvBiwIIieU</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/EkvBiwIIieU.mp3" length="127856492" type="audio/mpeg"/>
-      <itunes:duration>01:28:47</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/EkvBiwIIieU.mp3" length="126502316" type="audio/mpeg"/>
+      <itunes:duration>01:27:50</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:4NIa8COA_e4</guid>
@@ -251,8 +253,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 24 Oct 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=4NIa8COA_e4</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/4NIa8COA_e4.mp3" length="146942828" type="audio/mpeg"/>
-      <itunes:duration>01:42:03</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/4NIa8COA_e4.mp3" length="145565612" type="audio/mpeg"/>
+      <itunes:duration>01:41:05</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:O3moKFf-QOs</guid>
@@ -277,8 +279,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 17 Oct 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=O3moKFf-QOs</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/O3moKFf-QOs.mp3" length="156472748" type="audio/mpeg"/>
-      <itunes:duration>01:48:40</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/O3moKFf-QOs.mp3" length="155101868" type="audio/mpeg"/>
+      <itunes:duration>01:47:42</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:44aHtU4EbH8</guid>
@@ -307,8 +309,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 10 Oct 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=44aHtU4EbH8</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/44aHtU4EbH8.mp3" length="111174956" type="audio/mpeg"/>
-      <itunes:duration>01:17:12</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/44aHtU4EbH8.mp3" length="109778156" type="audio/mpeg"/>
+      <itunes:duration>01:16:13</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:t0VX_36rGQk</guid>
@@ -341,8 +343,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 03 Oct 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=t0VX_36rGQk</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/t0VX_36rGQk.mp3" length="149381036" type="audio/mpeg"/>
-      <itunes:duration>01:43:44</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/t0VX_36rGQk.mp3" length="147988268" type="audio/mpeg"/>
+      <itunes:duration>01:42:46</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:Ipbp9Lrwcb4</guid>
@@ -371,8 +373,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 26 Sep 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=Ipbp9Lrwcb4</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/Ipbp9Lrwcb4.mp3" length="120300524" type="audio/mpeg"/>
-      <itunes:duration>01:23:33</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/Ipbp9Lrwcb4.mp3" length="118928492" type="audio/mpeg"/>
+      <itunes:duration>01:22:35</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:q18zoZmQC5g</guid>
@@ -399,8 +401,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 19 Sep 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=q18zoZmQC5g</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/q18zoZmQC5g.mp3" length="110753900" type="audio/mpeg"/>
-      <itunes:duration>01:16:55</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/q18zoZmQC5g.mp3" length="109346732" type="audio/mpeg"/>
+      <itunes:duration>01:15:55</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:YwUmPMfkK4g</guid>
@@ -431,8 +433,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 05 Sep 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=YwUmPMfkK4g</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/YwUmPMfkK4g.mp3" length="130251500" type="audio/mpeg"/>
-      <itunes:duration>01:30:27</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/YwUmPMfkK4g.mp3" length="128837996" type="audio/mpeg"/>
+      <itunes:duration>01:29:28</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:AgLD4GuIM5Q</guid>
@@ -476,8 +478,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 29 Aug 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=AgLD4GuIM5Q</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/AgLD4GuIM5Q.mp3" length="131723756" type="audio/mpeg"/>
-      <itunes:duration>01:31:28</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/AgLD4GuIM5Q.mp3" length="130289516" type="audio/mpeg"/>
+      <itunes:duration>01:30:28</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:RM9lCrswSKM</guid>
@@ -499,8 +501,8 @@ También se habla de: el fin de la suscripción de 20 dólares, un monitor curvo
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 22 Aug 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=RM9lCrswSKM</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/RM9lCrswSKM.mp3" length="107880236" type="audio/mpeg"/>
-      <itunes:duration>01:14:55</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/RM9lCrswSKM.mp3" length="106380332" type="audio/mpeg"/>
+      <itunes:duration>01:13:52</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:-WQwvjn1350</guid>
@@ -530,8 +532,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 15 Aug 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=-WQwvjn1350</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/-WQwvjn1350.mp3" length="136596716" type="audio/mpeg"/>
-      <itunes:duration>01:34:52</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/-WQwvjn1350.mp3" length="135201644" type="audio/mpeg"/>
+      <itunes:duration>01:33:53</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:wi4DRBWISxc</guid>
@@ -563,8 +565,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 01 Aug 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=wi4DRBWISxc</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/wi4DRBWISxc.mp3" length="78401708" type="audio/mpeg"/>
-      <itunes:duration>00:54:27</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/wi4DRBWISxc.mp3" length="76987628" type="audio/mpeg"/>
+      <itunes:duration>00:53:27</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:Du6JFVuqXeY</guid>
@@ -627,8 +629,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 11 Jul 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=a99vLpA7P_I</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/a99vLpA7P_I.mp3" length="121934636" type="audio/mpeg"/>
-      <itunes:duration>01:24:41</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/a99vLpA7P_I.mp3" length="120354092" type="audio/mpeg"/>
+      <itunes:duration>01:23:34</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:rhyqYsn58EI</guid>
@@ -656,8 +658,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 04 Jul 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=rhyqYsn58EI</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/rhyqYsn58EI.mp3" length="138080492" type="audio/mpeg"/>
-      <itunes:duration>01:35:53</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/rhyqYsn58EI.mp3" length="136502828" type="audio/mpeg"/>
+      <itunes:duration>01:34:47</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:m-N9E0XtdSw</guid>
@@ -717,8 +719,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 20 Jun 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=Z5NvwBKldJI</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/Z5NvwBKldJI.mp3" length="104990444" type="audio/mpeg"/>
-      <itunes:duration>01:12:55</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/Z5NvwBKldJI.mp3" length="103625324" type="audio/mpeg"/>
+      <itunes:duration>01:11:57</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:keuPkHO-2mI</guid>
@@ -745,8 +747,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 13 Jun 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=keuPkHO-2mI</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/keuPkHO-2mI.mp3" length="89385452" type="audio/mpeg"/>
-      <itunes:duration>01:02:04</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/keuPkHO-2mI.mp3" length="89038700" type="audio/mpeg"/>
+      <itunes:duration>01:01:49</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:URzz55_ildM</guid>
@@ -781,8 +783,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 06 Jun 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=URzz55_ildM</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/URzz55_ildM.mp3" length="156533228" type="audio/mpeg"/>
-      <itunes:duration>01:48:42</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/URzz55_ildM.mp3" length="155168684" type="audio/mpeg"/>
+      <itunes:duration>01:47:45</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:aHg6jcaJnIs</guid>
@@ -816,8 +818,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 23 May 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=aHg6jcaJnIs</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/aHg6jcaJnIs.mp3" length="113097644" type="audio/mpeg"/>
-      <itunes:duration>01:18:32</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/aHg6jcaJnIs.mp3" length="111733676" type="audio/mpeg"/>
+      <itunes:duration>01:17:35</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:fG5BIyReTzE</guid>
@@ -849,8 +851,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 16 May 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=fG5BIyReTzE</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/fG5BIyReTzE.mp3" length="134630828" type="audio/mpeg"/>
-      <itunes:duration>01:33:30</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/fG5BIyReTzE.mp3" length="133268588" type="audio/mpeg"/>
+      <itunes:duration>01:32:32</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:p7k4CNQRay4</guid>
@@ -889,8 +891,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 09 May 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=p7k4CNQRay4</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/p7k4CNQRay4.mp3" length="144303020" type="audio/mpeg"/>
-      <itunes:duration>01:40:13</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/p7k4CNQRay4.mp3" length="142940780" type="audio/mpeg"/>
+      <itunes:duration>01:39:15</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:DwA5Ju8rJwY</guid>
@@ -921,8 +923,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 25 Apr 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=DwA5Ju8rJwY</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/DwA5Ju8rJwY.mp3" length="106477100" type="audio/mpeg"/>
-      <itunes:duration>01:13:57</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/DwA5Ju8rJwY.mp3" length="105113132" type="audio/mpeg"/>
+      <itunes:duration>01:12:59</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:u9bKK1HNhG0</guid>
@@ -988,8 +990,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 11 Apr 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=DjuthBN7YkE</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/DjuthBN7YkE.mp3" length="133947116" type="audio/mpeg"/>
-      <itunes:duration>01:33:01</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/DjuthBN7YkE.mp3" length="132630956" type="audio/mpeg"/>
+      <itunes:duration>01:32:06</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:uFaHWVYSwGQ</guid>
@@ -1030,8 +1032,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 28 Mar 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=uFaHWVYSwGQ</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/uFaHWVYSwGQ.mp3" length="128888684" type="audio/mpeg"/>
-      <itunes:duration>01:29:30</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/uFaHWVYSwGQ.mp3" length="127525868" type="audio/mpeg"/>
+      <itunes:duration>01:28:33</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:l6ZWPtwIaD4</guid>
@@ -1066,8 +1068,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 21 Mar 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=l6ZWPtwIaD4</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/l6ZWPtwIaD4.mp3" length="123200108" type="audio/mpeg"/>
-      <itunes:duration>01:25:33</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/l6ZWPtwIaD4.mp3" length="121829804" type="audio/mpeg"/>
+      <itunes:duration>01:24:36</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:pMgYi3fCqLQ</guid>
@@ -1093,8 +1095,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 07 Mar 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=pMgYi3fCqLQ</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/pMgYi3fCqLQ.mp3" length="104663852" type="audio/mpeg"/>
-      <itunes:duration>01:12:41</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/pMgYi3fCqLQ.mp3" length="103300460" type="audio/mpeg"/>
+      <itunes:duration>01:11:44</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:3YTsffoN0kE</guid>
@@ -1122,8 +1124,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 28 Feb 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=3YTsffoN0kE</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/3YTsffoN0kE.mp3" length="122080364" type="audio/mpeg"/>
-      <itunes:duration>01:24:47</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/3YTsffoN0kE.mp3" length="120706604" type="audio/mpeg"/>
+      <itunes:duration>01:23:49</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:DJ4ss1R0NkM</guid>
@@ -1152,8 +1154,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 21 Feb 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=DJ4ss1R0NkM</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/DJ4ss1R0NkM.mp3" length="89452844" type="audio/mpeg"/>
-      <itunes:duration>01:02:07</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/DJ4ss1R0NkM.mp3" length="88070444" type="audio/mpeg"/>
+      <itunes:duration>01:01:09</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:fCaWe-Let6Y</guid>
@@ -1185,8 +1187,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 31 Jan 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=fCaWe-Let6Y</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/fCaWe-Let6Y.mp3" length="115038188" type="audio/mpeg"/>
-      <itunes:duration>01:19:53</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/fCaWe-Let6Y.mp3" length="113674220" type="audio/mpeg"/>
+      <itunes:duration>01:18:56</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:8KfqYoxD-3s</guid>
@@ -1216,8 +1218,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 17 Jan 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=8KfqYoxD-3s</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/8KfqYoxD-3s.mp3" length="118961900" type="audio/mpeg"/>
-      <itunes:duration>01:22:37</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/8KfqYoxD-3s.mp3" length="117595628" type="audio/mpeg"/>
+      <itunes:duration>01:21:39</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:SOEPeFAj4ls</guid>
@@ -1249,8 +1251,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 10 Jan 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=SOEPeFAj4ls</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/SOEPeFAj4ls.mp3" length="118516652" type="audio/mpeg"/>
-      <itunes:duration>01:22:18</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/SOEPeFAj4ls.mp3" length="117153836" type="audio/mpeg"/>
+      <itunes:duration>01:21:21</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:m40y04OOzvs</guid>
@@ -1275,8 +1277,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 20 Dec 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=m40y04OOzvs</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/m40y04OOzvs.mp3" length="111510764" type="audio/mpeg"/>
-      <itunes:duration>01:17:26</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/m40y04OOzvs.mp3" length="110146796" type="audio/mpeg"/>
+      <itunes:duration>01:16:29</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:lm7B6EJa5XA</guid>
@@ -1309,8 +1311,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 13 Dec 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=lm7B6EJa5XA</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/lm7B6EJa5XA.mp3" length="123874028" type="audio/mpeg"/>
-      <itunes:duration>01:26:01</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/lm7B6EJa5XA.mp3" length="122508332" type="audio/mpeg"/>
+      <itunes:duration>01:25:04</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:YMCWOLzaIGQ</guid>
@@ -1335,8 +1337,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 06 Dec 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=YMCWOLzaIGQ</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/YMCWOLzaIGQ.mp3" length="118043180" type="audio/mpeg"/>
-      <itunes:duration>01:21:58</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/YMCWOLzaIGQ.mp3" length="116630828" type="audio/mpeg"/>
+      <itunes:duration>01:20:59</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:ut9FDl0vFh4</guid>
@@ -1366,8 +1368,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 29 Nov 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=ut9FDl0vFh4</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/ut9FDl0vFh4.mp3" length="108480428" type="audio/mpeg"/>
-      <itunes:duration>01:15:20</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/ut9FDl0vFh4.mp3" length="107099756" type="audio/mpeg"/>
+      <itunes:duration>01:14:22</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:YX7Dk9fJSOA</guid>
@@ -1392,8 +1394,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 22 Nov 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=YX7Dk9fJSOA</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/YX7Dk9fJSOA.mp3" length="102816044" type="audio/mpeg"/>
-      <itunes:duration>01:11:24</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/YX7Dk9fJSOA.mp3" length="101389868" type="audio/mpeg"/>
+      <itunes:duration>01:10:24</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:OvE-UR2q4dY</guid>
@@ -1418,8 +1420,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 15 Nov 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=OvE-UR2q4dY</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/OvE-UR2q4dY.mp3" length="96624044" type="audio/mpeg"/>
-      <itunes:duration>01:07:06</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/OvE-UR2q4dY.mp3" length="95262956" type="audio/mpeg"/>
+      <itunes:duration>01:06:09</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:y4rbCN_X1kg</guid>
@@ -1450,8 +1452,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 08 Nov 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=y4rbCN_X1kg</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/y4rbCN_X1kg.mp3" length="121292972" type="audio/mpeg"/>
-      <itunes:duration>01:24:14</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/y4rbCN_X1kg.mp3" length="119927852" type="audio/mpeg"/>
+      <itunes:duration>01:23:16</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:yJT-Tpmg3tQ</guid>
@@ -1483,8 +1485,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 01 Nov 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=yJT-Tpmg3tQ</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/yJT-Tpmg3tQ.mp3" length="120520556" type="audio/mpeg"/>
-      <itunes:duration>01:23:42</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/yJT-Tpmg3tQ.mp3" length="119157740" type="audio/mpeg"/>
+      <itunes:duration>01:22:44</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:_NWvViZ518g</guid>
@@ -1513,8 +1515,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 25 Oct 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=_NWvViZ518g</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/_NWvViZ518g.mp3" length="119783276" type="audio/mpeg"/>
-      <itunes:duration>01:23:11</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/_NWvViZ518g.mp3" length="118370924" type="audio/mpeg"/>
+      <itunes:duration>01:22:11</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:GRgIdPuxlRo</guid>
@@ -1543,8 +1545,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 18 Oct 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=GRgIdPuxlRo</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/GRgIdPuxlRo.mp3" length="124197164" type="audio/mpeg"/>
-      <itunes:duration>01:26:15</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/GRgIdPuxlRo.mp3" length="122833196" type="audio/mpeg"/>
+      <itunes:duration>01:25:17</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:k_l1V57qXh4</guid>
@@ -1575,8 +1577,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 27 Sep 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=k_l1V57qXh4</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/k_l1V57qXh4.mp3" length="113363180" type="audio/mpeg"/>
-      <itunes:duration>01:18:43</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/k_l1V57qXh4.mp3" length="112000940" type="audio/mpeg"/>
+      <itunes:duration>01:17:46</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:VyyV3Jfb54A</guid>
@@ -1598,8 +1600,8 @@ También se habla de: el feedback recibido de la audiencia, dejar WhatsApp y Met
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 20 Sep 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=VyyV3Jfb54A</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/VyyV3Jfb54A.mp3" length="90691244" type="audio/mpeg"/>
-      <itunes:duration>01:02:59</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/VyyV3Jfb54A.mp3" length="89324396" type="audio/mpeg"/>
+      <itunes:duration>01:02:01</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:ln-mHxbKOfI</guid>
@@ -1630,8 +1632,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 13 Sep 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=ln-mHxbKOfI</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/ln-mHxbKOfI.mp3" length="120058028" type="audio/mpeg"/>
-      <itunes:duration>01:23:22</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/ln-mHxbKOfI.mp3" length="118696940" type="audio/mpeg"/>
+      <itunes:duration>01:22:25</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:PRnEy93uZ0M</guid>
@@ -1667,8 +1669,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 06 Sep 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=PRnEy93uZ0M</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/PRnEy93uZ0M.mp3" length="106753580" type="audio/mpeg"/>
-      <itunes:duration>01:14:08</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/PRnEy93uZ0M.mp3" length="105380972" type="audio/mpeg"/>
+      <itunes:duration>01:13:10</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:8Ga3dRR3LoU</guid>
@@ -1704,8 +1706,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 05 Jul 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=8Ga3dRR3LoU</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/8Ga3dRR3LoU.mp3" length="103023980" type="audio/mpeg"/>
-      <itunes:duration>01:11:33</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/8Ga3dRR3LoU.mp3" length="101613932" type="audio/mpeg"/>
+      <itunes:duration>01:10:33</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:YZm5MfNHmM0</guid>
@@ -1736,8 +1738,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 28 Jun 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=YZm5MfNHmM0</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/YZm5MfNHmM0.mp3" length="114120044" type="audio/mpeg"/>
-      <itunes:duration>01:19:15</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/YZm5MfNHmM0.mp3" length="112657004" type="audio/mpeg"/>
+      <itunes:duration>01:18:13</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:ROm_WmHhHtc</guid>
@@ -1763,8 +1765,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 21 Jun 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=ROm_WmHhHtc</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/ROm_WmHhHtc.mp3" length="91266092" type="audio/mpeg"/>
-      <itunes:duration>01:03:23</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/ROm_WmHhHtc.mp3" length="89903852" type="audio/mpeg"/>
+      <itunes:duration>01:02:25</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:Nokcujs3MEY</guid>
@@ -1784,8 +1786,8 @@ También se habla de: Slackware, Gentoo y el soporte LTS de Ubuntu frente a Debi
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 14 Jun 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=Nokcujs3MEY</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/Nokcujs3MEY.mp3" length="79928108" type="audio/mpeg"/>
-      <itunes:duration>00:55:30</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/Nokcujs3MEY.mp3" length="78551468" type="audio/mpeg"/>
+      <itunes:duration>00:54:32</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:eZgX9FmCEZ4</guid>
@@ -1815,8 +1817,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 07 Jun 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=eZgX9FmCEZ4</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/eZgX9FmCEZ4.mp3" length="88728236" type="audio/mpeg"/>
-      <itunes:duration>01:01:37</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/eZgX9FmCEZ4.mp3" length="87269228" type="audio/mpeg"/>
+      <itunes:duration>01:00:36</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:PdRqXrDtVNU</guid>
@@ -1845,8 +1847,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 31 May 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=PdRqXrDtVNU</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/PdRqXrDtVNU.mp3" length="113267564" type="audio/mpeg"/>
-      <itunes:duration>01:18:39</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/PdRqXrDtVNU.mp3" length="111803372" type="audio/mpeg"/>
+      <itunes:duration>01:17:38</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:EtGU0c6WUnA</guid>
@@ -1874,8 +1876,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 24 May 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=EtGU0c6WUnA</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/EtGU0c6WUnA.mp3" length="110582252" type="audio/mpeg"/>
-      <itunes:duration>01:16:48</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/EtGU0c6WUnA.mp3" length="109164716" type="audio/mpeg"/>
+      <itunes:duration>01:15:48</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:KbnGMjOuDWE</guid>
@@ -1910,8 +1912,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 17 May 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=KbnGMjOuDWE</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/KbnGMjOuDWE.mp3" length="115504172" type="audio/mpeg"/>
-      <itunes:duration>01:20:13</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/KbnGMjOuDWE.mp3" length="114105644" type="audio/mpeg"/>
+      <itunes:duration>01:19:14</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:YjFIpSVB5KA</guid>
@@ -1948,8 +1950,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 03 May 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=YjFIpSVB5KA</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/YjFIpSVB5KA.mp3" length="96139628" type="audio/mpeg"/>
-      <itunes:duration>01:06:46</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/YjFIpSVB5KA.mp3" length="94680620" type="audio/mpeg"/>
+      <itunes:duration>01:05:44</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:TdkNfWCDe8k</guid>
@@ -1979,8 +1981,8 @@ Enlaces del episodio:
 Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Sat, 26 Apr 2025 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=TdkNfWCDe8k</link>
-      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/TdkNfWCDe8k.mp3" length="102736556" type="audio/mpeg"/>
-      <itunes:duration>01:11:21</itunes:duration>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/TdkNfWCDe8k.mp3" length="101276972" type="audio/mpeg"/>
+      <itunes:duration>01:10:19</itunes:duration>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:19prG_ZD8QI</guid>
