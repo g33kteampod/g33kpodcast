@@ -1,14 +1,8 @@
 const rss = document.querySelector('.rss');
 const rssLabel = rss.querySelector('span');
-const player = document.querySelector('#player');
-const audio = player.querySelector('audio');
-const speed = player.querySelector('select');
-const errorMessage = document.querySelector('#audio-error');
 const dialog = document.querySelector('dialog');
-const detailsButton = document.querySelector('#play-details');
 const videos = document.querySelector('.videos iframe');
 const playlists = document.querySelectorAll('.lists a');
-let current;
 let copyTimeout;
 
 if (navigator.clipboard) {
@@ -31,15 +25,13 @@ if (navigator.clipboard) {
 }
 
 // The channel uploads playlist stays current without a YouTube API key.
-function showPlaylist(link, autoplay) {
-  audio.pause();
+function showPlaylist(link) {
   for (const option of playlists) {
     if (option === link) option.setAttribute('aria-current', 'true');
     else option.removeAttribute('aria-current');
   }
   const url = new URL(videos.src);
   url.searchParams.set('list', new URL(link.href).searchParams.get('list'));
-  url.searchParams.set('autoplay', autoplay ? '1' : '0');
   videos.title = link.textContent + ' de G33kTeam';
   videos.src = url;
   document.querySelector('#youtube').href = link.href;
@@ -47,58 +39,64 @@ function showPlaylist(link, autoplay) {
 for (const link of playlists) {
   link.addEventListener('click', event => {
     event.preventDefault();
-    showPlaylist(link, false);
+    showPlaylist(link);
   });
 }
-document.querySelector('#latest').addEventListener('click', () => {
-  showPlaylist(playlists[0], true);
-});
 
-// Older titles in the feed contain only the show name and episode number.
-const topics = {
-  eZgX9FmCEZ4: 'NimboxAI Studio, Git MCP y Codex',
-  uSh9T5QTXNw: 'Agentes de voz, LiveKit y Windsurf',
-  zcobSThCfHk: 'Lynx, Java y automatización del navegador',
-  i3DIIoTF1f4: 'TypeScript en Go, Gemini y Gemma 3',
-  L_i6fZx4gHU: 'Kaiban JS, modelos de difusión y Zen Browser',
+// Older directories use different episode numbers. Only link verified matches by video ID.
+const episodeLinks = {
+  uSh9T5QTXNw: {
+    spotify: 'https://open.spotify.com/episode/28eNfCOejEuLDWMXkuULf1',
+    apple: 'https://podcasts.apple.com/es/podcast/id1804046217?i=1000702333038',
+    ivoox: 'https://www.ivoox.com/g33k-team-capitulo-6-temporada-1-audios-mp3_rf_144478399_1.html',
+  },
+  zcobSThCfHk: {
+    spotify: 'https://open.spotify.com/episode/1JKLM6mTwHlNmsjnZzHtZd',
+    apple: 'https://podcasts.apple.com/es/podcast/id1804046217?i=1000701401287',
+    ivoox: 'https://www.ivoox.com/g33k-team-capitulo-5-temporada-1-audios-mp3_rf_144053095_1.html',
+  },
 };
 
-function mediaURL(value) {
-  if (!value) return null;
-  let url;
-  try {
-    url = new URL(value, document.baseURI);
-  } catch {
-    return null;
-  }
-  if (!['https:', 'http:'].includes(url.protocol)) return null;
-  // Use the checked-out MP3s on local previews as well as on the public site.
-  if (url.hostname === 'podcast.g33k.team' && url.pathname.startsWith('/videos/')) {
-    return new URL('.' + url.pathname, document.baseURI);
-  }
-  return url;
+const preference = document.querySelector('#platform');
+const latest = document.querySelector('#latest');
+const archive = document.querySelector('#episodes');
+const more = document.querySelector('#more');
+const storageKey = 'g33kteam.platform';
+const platforms = new Map(Array.from(document.querySelectorAll('[data-platform]'),
+  link => [link.dataset.platform, link]));
+
+for (const [key, link] of platforms) {
+  preference.add(new Option(link.textContent, key));
+}
+try {
+  const saved = localStorage.getItem(storageKey);
+  if (platforms.has(saved)) preference.value = saved;
+} catch {
+  // The selector still works when storage is disabled.
 }
 
-function readItem(item) {
-  const field = name => item.getElementsByTagName(name)[0]?.textContent.trim() || '';
-  const file = item.querySelector('enclosure');
-  const src = mediaURL(file?.getAttribute('url'));
-  const video = mediaURL(field('link'));
-  const id = video?.searchParams.get('v');
-  const date = new Date(field('pubDate'));
-  const size = Number(file?.getAttribute('length'));
+function destination(episode, key) {
+  const url = key === 'youtube' ? episode.url : episodeLinks[episode.id]?.[key];
+  const platform = platforms.get(key);
   return {
-    src, video,
-    title: topics[id] || field('title'),
-    feedTitle: field('title'),
-    description: field('description'),
-    meta: [
-      Number.isFinite(date.getTime()) && date.toLocaleDateString('es-ES', { dateStyle: 'medium' }),
-      field('itunes:duration'),
-      size > 0 && Math.round(size / 1e6) + ' MB',
-    ].filter(Boolean),
+    href: url || platform.href,
+    label: url ? 'Abrir episodio' : 'Abrir programa',
+    name: platform.textContent,
   };
 }
+
+function saveChoice(key) {
+  preference.value = key;
+  try {
+    if (key) localStorage.setItem(storageKey, key);
+    else localStorage.removeItem(storageKey);
+  } catch {
+    // Keep the choice in this tab.
+  }
+  updateLinks();
+}
+
+preference.onchange = () => saveChoice(preference.value);
 
 function addDescription(description) {
   const content = document.querySelector('#description');
@@ -115,20 +113,35 @@ function addDescription(description) {
   }
 }
 
-function openDetails(episode) {
+function choose(episode, showNotes = false) {
   dialog.querySelector('h2').textContent = episode.title;
-  const metadata = episode.row.querySelector('.meta').textContent;
-  dialog.querySelector('.meta').textContent = episode.title === episode.feedTitle
-    ? metadata : episode.feedTitle + ' · ' + metadata;
+  dialog.querySelector('.meta').textContent = episode.date;
+  const destinations = dialog.querySelector('#destinations');
+  const remember = dialog.querySelector('#remember');
+  remember.checked = !preference.value;
+  destinations.replaceChildren();
+  for (const key of ['youtube', 'spotify', 'apple', 'amazon', 'ivoox']) {
+    const target = destination(episode, key);
+    const link = platforms.get(key).cloneNode(true);
+    link.href = target.href;
+    const label = document.createElement('small');
+    label.textContent = target.label;
+    label.append(document.querySelector('.telegram svg').cloneNode(true));
+    link.append(label);
+    link.onclick = () => {
+      if (remember.checked) saveChoice(key);
+      dialog.close();
+    };
+    destinations.append(link);
+  }
+  const notes = dialog.querySelector('details');
+  notes.hidden = !episode.description;
+  notes.open = showNotes && !notes.hidden;
   addDescription(episode.description);
-  detailsButton.textContent = episode.src ? 'Escuchar episodio' : 'Ver en YouTube';
-  detailsButton.onclick = () => {
-    dialog.close();
-    if (episode.src) play(episode);
-    else location.assign(episode.video.href);
-  };
   dialog.showModal();
+  dialog.scrollTop = 0;
 }
+
 dialog.addEventListener('click', event => {
   if (event.target !== dialog) return;
   const { top, bottom, left, right } = dialog.getBoundingClientRect();
@@ -137,109 +150,167 @@ dialog.addEventListener('click', event => {
   }
 });
 
-function updateControls() {
-  const playing = !audio.paused;
-  document.body.classList.toggle('playing', playing);
-  if (!current?.src) return;
-  const button = current.row.querySelector('.toggle');
-  button.classList.toggle('active', playing);
-  button.setAttribute('aria-label', (playing ? 'Pausar ' : 'Reproducir ') + current.title);
-  button.querySelector('use').setAttribute('href', playing ? '#pause' : '#play');
+const search = document.querySelector('.search input');
+const seasons = document.querySelector('#seasons');
+const empty = document.querySelector('#empty');
+let episodes = [];
+let season = '';
+let filtered = [];
+let shown = 0;
+
+function normalize(text) {
+  return text.normalize('NFKD').replace(/\p{Mark}/gu, '').toLowerCase();
 }
 
-function play(episode) {
-  if (episode !== current) {
-    audio.pause();
-    updateControls();
-    current = episode;
-    player.hidden = false;
-    player.querySelector('strong').textContent = episode.title;
-    player.querySelector('[download]').href = episode.src.href;
-    audio.src = episode.src.href;
+function setEpisodeLink(link, episode) {
+  const key = preference.value;
+  const target = key && destination(episode, key);
+  link.href = target ? target.href : episode.url;
+  if (target) link.removeAttribute('aria-haspopup');
+  else link.setAttribute('aria-haspopup', 'dialog');
+  link.onclick = event => {
+    if (!key && !event.ctrlKey && !event.metaKey && !event.shiftKey) {
+      event.preventDefault();
+      choose(episode);
+    }
+  };
+  return target;
+}
+
+function updateLinks() {
+  const first = episodes[0];
+  const target = setEpisodeLink(latest, first);
+  const channelOnly = target && target.href === platforms.get(preference.value).href;
+  latest.querySelector('span').textContent = channelOnly ? 'Abrir programa' : 'Último episodio';
+  latest.title = channelOnly ? target.name : first.title;
+  showResults();
+}
+
+function drawSleeve(row, episode) {
+  const number = row.querySelector('.number');
+  const cover = row.querySelector('.cover');
+  if (!episode.number) {
+    cover.classList.add('special');
+    return;
   }
-  errorMessage.hidden = true;
-  audio.play().catch(error => {
-    if (error.name !== 'AbortError' && current === episode) reportAudioError();
-  });
+  for (const digit of episode.number.padStart(2, '0')) {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 100 160');
+    svg.setAttribute('preserveAspectRatio', 'none');
+    const use = document.createElementNS(svg.namespaceURI, 'use');
+    use.setAttribute('width', '100');
+    use.setAttribute('height', '160');
+    use.setAttribute('href', 'assets/numeros.svg#n' + digit);
+    svg.append(use);
+    number.append(svg);
+  }
+  cover.dataset.ink = episode.variant;
 }
-
-function reportAudioError() {
-  if (!current) return;
-  errorMessage.hidden = false;
-  const fallback = errorMessage.querySelector('a');
-  fallback.hidden = !current.video;
-  if (current.video) fallback.href = current.video.href;
-}
-
-speed.onchange = () => {
-  audio.defaultPlaybackRate = audio.playbackRate = Number(speed.value);
-};
-audio.addEventListener('ratechange', () => {
-  speed.value = String(audio.playbackRate);
-});
-audio.addEventListener('error', reportAudioError);
-audio.addEventListener('play', () => {
-  videos.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), new URL(videos.src).origin);
-  updateControls();
-});
-audio.addEventListener('pause', updateControls);
-player.querySelector('.close').addEventListener('click', () => {
-  audio.pause();
-  updateControls();
-  current.row.querySelector('.toggle').focus();
-  player.hidden = true;
-  current = null;
-  audio.removeAttribute('src');
-  audio.load();
-});
 
 function renderEpisode(episode) {
   const row = document.querySelector('#row').content.firstElementChild.cloneNode(true);
-  episode.row = row;
   row.querySelector('h3').textContent = episode.title;
-  const meta = row.querySelector('.meta');
-  meta.textContent = episode.meta.join(' · ');
+  drawSleeve(row, episode);
+  const target = setEpisodeLink(row.querySelector('.episode'), episode);
+  row.querySelector('.meta').textContent = target
+    ? episode.date + ' · ' + target.label + ' en ' + target.name
+    : episode.date;
   const notes = row.querySelector('.notes');
-  notes.setAttribute('aria-label', 'Detalles de ' + episode.title);
-  notes.onclick = () => openDetails(episode);
-  const toggle = row.querySelector('.toggle');
-  toggle.setAttribute('aria-label', 'Reproducir ' + episode.title);
-  toggle.onclick = () => {
-    if (!episode.src) location.assign(episode.video.href);
-    else if (current === episode && !audio.paused) audio.pause();
-    else play(episode);
-  };
+  notes.textContent = episode.description ? 'Detalles' : 'Plataformas';
+  notes.setAttribute('aria-label', notes.textContent + ' de ' + episode.title);
+  notes.setAttribute('aria-haspopup', 'dialog');
+  notes.onclick = () => choose(episode, true);
   return row;
 }
 
-async function loadArchive() {
-  const response = await fetch('feed.rss');
-  if (!response.ok) throw Error('RSS');
-  const xml = new DOMParser().parseFromString(await response.text(), 'application/xml');
-  const episodes = Array.from(xml.querySelectorAll('item'), readItem).filter(item => item.src || item.video);
-  if (!episodes.length) throw Error('RSS');
-  document.querySelector('#episodes').replaceChildren(...episodes.map(renderEpisode));
-
-  // Some feed entries have an enclosure but no corresponding MP3 on the host.
-  for (const episode of episodes) {
-    if (!episode.video) continue;
-    if (!episode.src) videoOnly(episode);
-    else if (episode.src.origin === location.origin) {
-      fetch(episode.src, { method: 'HEAD' }).then(check => {
-        if (check.status === 404 || check.status === 410) videoOnly(episode);
-      }).catch(() => { /* Keep playback available if HEAD is unsupported. */ });
-    }
-  }
+function showResults() {
+  archive.replaceChildren(...filtered.slice(0, shown).map(renderEpisode));
+  empty.hidden = filtered.length !== 0;
+  more.hidden = shown >= filtered.length;
 }
 
-function videoOnly(episode) {
-  episode.src = null;
-  episode.row.querySelector('.meta').textContent = episode.meta[0] + ' · Solo vídeo';
-  const toggle = episode.row.querySelector('.toggle');
-  toggle.setAttribute('aria-label', 'Ver en YouTube: ' + episode.title);
-  toggle.querySelector('use').setAttribute('href', '#arrow');
+function filterArchive() {
+  const terms = normalize(search.value).trim().split(/\s+/);
+  filtered = episodes.filter(ep =>
+    (!season || ep.season === season) && terms.every(term => ep.searchable.includes(term))
+  );
+  shown = 10;
+  showResults();
+}
+
+function selectSeason(value) {
+  season = value;
+  for (const button of seasons.children) {
+    button.setAttribute('aria-pressed', String(button.value === season));
+  }
+  filterArchive();
+}
+
+function readEpisode(item, index) {
+  const field = name => item.querySelector(name)?.textContent.trim() || '';
+  const id = field('guid').match(/^yt:video:([\w-]{11})$/)?.[1];
+  const title = field('title');
+  const date = new Date(field('pubDate'));
+  if (!id || !title || !Number.isFinite(date.getTime())) return null;
+  const description = field('description');
+  const match = title.match(/\bS(\d+)E(\d+)\b/i);
+  const formatted = date.toLocaleDateString('es-ES', { dateStyle: 'medium' });
+  return {
+    id, title, description,
+    url: 'https://www.youtube.com/watch?v=' + id,
+    date: formatted,
+    season: match?.[1],
+    number: match?.[2],
+    variant: index % 3,
+    searchable: normalize([title, formatted, description].join(' ')),
+  };
+}
+
+async function loadArchive() {
+  const response = await fetch('feed.xml');
+  if (!response.ok) throw Error('RSS');
+  const xml = new DOMParser().parseFromString(await response.text(), 'application/xml');
+  episodes = Array.from(xml.querySelectorAll('channel > item'), readEpisode).filter(Boolean);
+  if (!episodes.length) throw Error('RSS');
+
+  for (const value of new Set(episodes.map(ep => ep.season).filter(Boolean))) {
+    const tab = document.createElement('button');
+    tab.value = value;
+    tab.textContent = 'T' + value;
+    tab.setAttribute('aria-label', 'Temporada ' + value);
+    tab.setAttribute('aria-pressed', 'false');
+    seasons.append(tab);
+  }
+  seasons.onclick = event => {
+    if (event.target.matches('button')) selectSeason(event.target.value);
+  };
+  search.oninput = filterArchive;
+  empty.querySelector('button').onclick = () => {
+    search.value = '';
+    selectSeason('');
+    search.focus();
+  };
+  more.onclick = () => {
+    const start = shown;
+    shown += 10;
+    archive.append(...filtered.slice(start, shown).map(renderEpisode));
+    more.hidden = shown >= filtered.length;
+    archive.children[start].querySelector('a').focus({ preventScroll: true });
+  };
+  const random = document.querySelector('#random');
+  random.querySelector('span').textContent = 'Al azar';
+  random.setAttribute('aria-haspopup', 'dialog');
+  random.onclick = event => {
+    event.preventDefault();
+    choose(episodes[Math.floor(Math.random() * episodes.length)]);
+  };
+  document.querySelector('#preference').hidden = false;
+  document.querySelector('.tools').hidden = false;
+  filtered = episodes;
+  shown = 10;
+  updateLinks();
 }
 
 loadArchive().catch(() => {
-  document.querySelector('#episodes p').prepend('No se pudo cargar el archivo. ');
+  archive.querySelector('p').prepend('No se pudo cargar el archivo. ');
 });

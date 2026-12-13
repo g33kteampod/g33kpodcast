@@ -1,136 +1,952 @@
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
-    <title>G33K TEAM</title>
-    <description>G33KTEAM es una comunidad de profesionales y entusiastas unidos por la pasión por la tecnología, la inteligencia artificial y el desarrollo de software. Somos un punto de encuentro donde arquitectos de software, especialistas en marketing digital y expertos en IA comparten conocimientos, experiencias y recursos para impulsar la innovación tecnológica.
-Nuestro ecosistema fomenta la colaboración entre mentes creativas y analíticas, creando un espacio donde las ideas se transforman en soluciones prácticas para los desafíos tecnológicos actuales. En G33KTEAM, combinamos rigor técnico con visión estratégica, ayudando a nuestros miembros a mantenerse a la vanguardia en un mundo digital en constante evolución.
-¡Únete a G33KTEAM y forma parte de una comunidad que está redefiniendo el futuro de la tecnología
-</description>
-    <author>
-      <name>G33K TEAM</name>
-      <uri>https://www.youtube.com/channel/UCmhVhM793njn02ArOCv3yDA</uri>
-    </author>
-    <link>https://www.youtube.com/channel/UCmhVhM793njn02ArOCv3yDA</link>
-    <atom:link href="https://podcast.g33k.team" rel="self" type="application/rss+xml"/>
-    <language>en</language>
-    <itunes:author>G33K TEAM</itunes:author>
-    <itunes:type>episodic</itunes:type>
-    <itunes:explicit>No</itunes:explicit>
-    <itunes:image href="https://yt3.googleusercontent.com/9gLETujVz5t4RM0mqez92uUH7agTnX1kJIYFA9lK7B4glI93lMX-zSyoqrdE-E2OnHpVE1fuYQ=s900-c-k-c0x00ffffff-no-rj"/>
+    <title>G33kTeam</title>
+    <link>https://podcast.g33k.team/</link>
+    <description>IA, código y cacharros. Episodios de G33kTeam en YouTube.</description>
+    <language>es</language>
+    <atom:link href="https://podcast.g33k.team/feed.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://podcast.g33k.team/podcast.png</url>
+      <title>G33kTeam</title>
+      <link>https://podcast.g33k.team/</link>
+    </image>
     <item>
-      <guid isPermaLink="false">yt:video:5G9As2LuS9Q</guid>
-      <title>G33K TEAM - Capítulo 4 temporada 1</title>
-      <description>📺 G33K TEAM Capítulo 4 Temporada 1 🚀 #InteligenciaArtificial #Computación #Automatización
-¡Únete a nuestra comunidad! https://t.me/g33k_team
+      <guid isPermaLink="false">yt:video:p3JoSS39IGE</guid>
+      <title>G33K TEAM - S2E68</title>
+      <link>https://www.youtube.com/watch?v=p3JoSS39IGE</link>
+      <pubDate>Sat, 12 Dec 2026 06:16:46 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:Za7a1HJvFCo</guid>
+      <title>G33K TEAM - S2E67</title>
+      <link>https://www.youtube.com/watch?v=Za7a1HJvFCo</link>
+      <pubDate>Sat, 05 Dec 2026 06:05:28 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:tSfJCFBO9TM</guid>
+      <title>G33K TEAM - S2E66</title>
+      <link>https://www.youtube.com/watch?v=tSfJCFBO9TM</link>
+      <pubDate>Sat, 28 Nov 2026 05:43:02 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:DTyQhMBP3OY</guid>
+      <title>G33K TEAM - S2E66</title>
+      <link>https://www.youtube.com/watch?v=DTyQhMBP3OY</link>
+      <pubDate>Sat, 21 Nov 2026 05:45:31 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:SsLASJK_th0</guid>
+      <title>G33K TEAM - S2E65</title>
+      <link>https://www.youtube.com/watch?v=SsLASJK_th0</link>
+      <pubDate>Sat, 14 Nov 2026 05:48:22 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:r_pElD1Gs1U</guid>
+      <title>G33K TEAM - S2E64</title>
+      <link>https://www.youtube.com/watch?v=r_pElD1Gs1U</link>
+      <pubDate>Sat, 07 Nov 2026 05:29:20 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:EkvBiwIIieU</guid>
+      <title>G33K TEAM - S2E63</title>
+      <link>https://www.youtube.com/watch?v=EkvBiwIIieU</link>
+      <pubDate>Sat, 31 Oct 2026 05:43:57 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:4NIa8COA_e4</guid>
+      <title>G33K TEAM - S2E62</title>
+      <link>https://www.youtube.com/watch?v=4NIa8COA_e4</link>
+      <pubDate>Sat, 24 Oct 2026 04:48:59 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:O3moKFf-QOs</guid>
+      <title>G33K TEAM - S2E61</title>
+      <link>https://www.youtube.com/watch?v=O3moKFf-QOs</link>
+      <pubDate>Sat, 17 Oct 2026 04:56:26 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:44aHtU4EbH8</guid>
+      <title>G33K TEAM - S2E60</title>
+      <link>https://www.youtube.com/watch?v=44aHtU4EbH8</link>
+      <pubDate>Sat, 10 Oct 2026 04:33:24 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:t0VX_36rGQk</guid>
+      <title>G33K TEAM - S2E59</title>
+      <link>https://www.youtube.com/watch?v=t0VX_36rGQk</link>
+      <pubDate>Sat, 03 Oct 2026 04:52:57 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:Ipbp9Lrwcb4</guid>
+      <title>G33K TEAM - S2E58</title>
+      <link>https://www.youtube.com/watch?v=Ipbp9Lrwcb4</link>
+      <pubDate>Sat, 26 Sep 2026 04:57:56 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:q18zoZmQC5g</guid>
+      <title>G33K TEAM - S2E57</title>
+      <link>https://www.youtube.com/watch?v=q18zoZmQC5g</link>
+      <pubDate>Sat, 19 Sep 2026 04:24:36 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:YwUmPMfkK4g</guid>
+      <title>G33K TEAM - S2E56</title>
+      <link>https://www.youtube.com/watch?v=YwUmPMfkK4g</link>
+      <pubDate>Sat, 05 Sep 2026 04:37:25 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:AgLD4GuIM5Q</guid>
+      <title>G33K TEAM - S2E55</title>
+      <link>https://www.youtube.com/watch?v=AgLD4GuIM5Q</link>
+      <pubDate>Sat, 29 Aug 2026 04:39:44 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:RM9lCrswSKM</guid>
+      <title>G33K TEAM - S2E55</title>
+      <link>https://www.youtube.com/watch?v=RM9lCrswSKM</link>
+      <pubDate>Sat, 22 Aug 2026 04:21:46 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:-WQwvjn1350</guid>
+      <title>G33K TEAM - S2E54</title>
+      <link>https://www.youtube.com/watch?v=-WQwvjn1350</link>
+      <pubDate>Sat, 15 Aug 2026 04:48:58 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:wi4DRBWISxc</guid>
+      <title>G33K TEAM - S2E52</title>
+      <link>https://www.youtube.com/watch?v=wi4DRBWISxc</link>
+      <pubDate>Sat, 01 Aug 2026 04:03:11 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:Du6JFVuqXeY</guid>
+      <title>G33K TEAM - S2E52</title>
+      <link>https://www.youtube.com/watch?v=Du6JFVuqXeY</link>
+      <pubDate>Sat, 18 Jul 2026 04:52:05 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:a99vLpA7P_I</guid>
+      <title>G33K TEAM - S2E51</title>
+      <link>https://www.youtube.com/watch?v=a99vLpA7P_I</link>
+      <pubDate>Sat, 11 Jul 2026 04:39:01 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:rhyqYsn58EI</guid>
+      <title>G33K TEAM - S2E50</title>
+      <link>https://www.youtube.com/watch?v=rhyqYsn58EI</link>
+      <pubDate>Sat, 04 Jul 2026 04:48:07 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:m-N9E0XtdSw</guid>
+      <title>G33K TEAM - S2E49</title>
+      <link>https://www.youtube.com/watch?v=m-N9E0XtdSw</link>
+      <pubDate>Sat, 27 Jun 2026 04:29:37 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:Kn1-yCLJom0</guid>
+      <title>G33K TEAM - S2E49</title>
+      <link>https://www.youtube.com/watch?v=Kn1-yCLJom0</link>
+      <pubDate>Fri, 26 Jun 2026 15:09:51 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:Z5NvwBKldJI</guid>
+      <title>G33K TEAM - S2E48</title>
+      <link>https://www.youtube.com/watch?v=Z5NvwBKldJI</link>
+      <pubDate>Sat, 20 Jun 2026 04:19:39 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:keuPkHO-2mI</guid>
+      <title>G33K TEAM - S2E47</title>
+      <link>https://www.youtube.com/watch?v=keuPkHO-2mI</link>
+      <pubDate>Sat, 13 Jun 2026 04:13:03 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:URzz55_ildM</guid>
+      <title>G33K TEAM - S2E46</title>
+      <link>https://www.youtube.com/watch?v=URzz55_ildM</link>
+      <pubDate>Sat, 06 Jun 2026 05:01:50 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:aHg6jcaJnIs</guid>
+      <title>G33K TEAM - S2E45</title>
+      <link>https://www.youtube.com/watch?v=aHg6jcaJnIs</link>
+      <pubDate>Sat, 23 May 2026 04:37:14 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:fG5BIyReTzE</guid>
+      <title>G33K TEAM - S2E44</title>
+      <link>https://www.youtube.com/watch?v=fG5BIyReTzE</link>
+      <pubDate>Sat, 16 May 2026 04:41:35 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:p7k4CNQRay4</guid>
+      <title>G33K TEAM - S2E43</title>
+      <link>https://www.youtube.com/watch?v=p7k4CNQRay4</link>
+      <pubDate>Sat, 09 May 2026 04:49:53 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:DwA5Ju8rJwY</guid>
+      <title>G33K TEAM - S2E42</title>
+      <link>https://www.youtube.com/watch?v=DwA5Ju8rJwY</link>
+      <pubDate>Sat, 25 Apr 2026 04:22:11 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:u9bKK1HNhG0</guid>
+      <title>G33K TEAM - S2E41</title>
+      <link>https://www.youtube.com/watch?v=u9bKK1HNhG0</link>
+      <pubDate>Sat, 18 Apr 2026 05:24:31 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:DjuthBN7YkE</guid>
+      <title>G33K TEAM - S2E40</title>
+      <link>https://www.youtube.com/watch?v=DjuthBN7YkE</link>
+      <pubDate>Sat, 11 Apr 2026 04:38:51 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:uFaHWVYSwGQ</guid>
+      <title>G33K TEAM - S2E39</title>
+      <link>https://www.youtube.com/watch?v=uFaHWVYSwGQ</link>
+      <pubDate>Sat, 28 Mar 2026 05:37:24 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:l6ZWPtwIaD4</guid>
+      <title>G33K TEAM - S2E38</title>
+      <link>https://www.youtube.com/watch?v=l6ZWPtwIaD4</link>
+      <pubDate>Sat, 21 Mar 2026 05:45:51 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:pMgYi3fCqLQ</guid>
+      <title>G33K TEAM - S2E37</title>
+      <link>https://www.youtube.com/watch?v=pMgYi3fCqLQ</link>
+      <pubDate>Sat, 07 Mar 2026 05:21:21 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:3YTsffoN0kE</guid>
+      <title>G33K TEAM - S2E35</title>
+      <link>https://www.youtube.com/watch?v=3YTsffoN0kE</link>
+      <pubDate>Sat, 28 Feb 2026 05:32:37 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:DJ4ss1R0NkM</guid>
+      <title>G33K TEAM - S2E35</title>
+      <link>https://www.youtube.com/watch?v=DJ4ss1R0NkM</link>
+      <pubDate>Sat, 21 Feb 2026 05:06:36 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:fCaWe-Let6Y</guid>
+      <title>G33K TEAM - S2E34</title>
+      <link>https://www.youtube.com/watch?v=fCaWe-Let6Y</link>
+      <pubDate>Sat, 31 Jan 2026 05:30:30 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:8KfqYoxD-3s</guid>
+      <title>G33K TEAM - S2E33</title>
+      <link>https://www.youtube.com/watch?v=8KfqYoxD-3s</link>
+      <pubDate>Sat, 17 Jan 2026 05:42:23 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:SOEPeFAj4ls</guid>
+      <title>G33K TEAM - S2E32</title>
+      <link>https://www.youtube.com/watch?v=SOEPeFAj4ls</link>
+      <pubDate>Sat, 10 Jan 2026 08:31:20 GMT</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:m40y04OOzvs</guid>
+      <title>G33K TEAM - S1E33 | Robo Vecinal, Pizza UNESCO y Prioridades Trastocadas 🚨🍕🤝</title>
+      <link>https://www.youtube.com/watch?v=m40y04OOzvs</link>
+      <pubDate>Sat, 20 Dec 2025 05:28:08 GMT</pubDate>
+      <description>⏱️ CAPÍTULOS:
+0:00 🎙️ Intro G33K TEAM - S1E33
+01:22 🇮🇹 Italia: Pizza y gastronomía
+06:40 🚨 Robo en casa del vecino: Inicio
+14:00 ⚙️ El problema de las alarmas antiguas
+18:20 📡 Radiofrecuencia y antenas
+27:00 ☁️ IA y desarrollo en la nube
+31:10 🏠 Domótica: Integración de alarmas
+33:15 📢 Sirenas y automatismos
+37:40 🚨 Lametric: Alarma disparada
+41:00 📱 Notificaciones con Entify
 
-¡El equipo de expertos en tecnología regresa con un episodio lleno de innovaciones disruptivas! 🧠 En este cuarto capítulo, exploramos las fronteras de la IA, computación cuántica y herramientas de automatización:
+---
+🎙️ G33K TEAM - Temporada 1, Episodio 33
+📺 ¡Suscríbete para más contenido tech!
 
+#G33KTEAM #TechPodcast #Tecnología #IA #Desarrollo</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:lm7B6EJa5XA</guid>
+      <title>G33K TEAM - S1E32 | IBM compra Confluent 💣, Cámaras Miniatura 🤯 y Output vs Outcome 🤔</title>
+      <link>https://www.youtube.com/watch?v=lm7B6EJa5XA</link>
+      <pubDate>Sat, 13 Dec 2025 05:36:23 GMT</pubDate>
+      <description>⏱️ CAPÍTULOS:
+0:00 🎙️Intro G33K TEAM - S1E32
+02:04 🤯 La cámara más pequeña
+04:46 🤒 Oriol tocado, Néstor cafeinado
+06:37 🎯 Temas del día
+07:48 🔗 Falta el link en redes!
+11:23 📰 Noticias de la semana
+11:56 💣 KBM compra Confluent
+17:42 🤖 Gemini 1.5 Pro: El futuro?
+21:17 💸 Precios de la API de Open AI
+22:58 🤯 Chat GPT 5.2?
+28:58 🔐 Fallo de seguridad en React
+35:26 🔄 Output vs Outcome
+40:17 🧪 Pruebas A/B y Canary Deployments
+45:43 📉 Métricas y funcionalidades
+47:58 👨‍💻 Productividad y agentes de IA
+50:56 🤖 IA: Caso de uso real con PDF
 
-🔊 OpenAI.fm - La revolución de los nuevos sistemas TTS y STT de OpenAI que están transformando la interacción por voz
-⚛️ Computación Cuántica - Analizamos los últimos avances y cómo están cambiando el panorama del procesamiento de datos
-🤖 Second Me (secondme.io) - La primera plataforma de identidad AI open-source que representa tu auténtico yo con privacidad total y memoria jerárquica
-🌐 Zen Browser - Solución definitiva para el caos digital con gestión inteligente de pestañas y flujos de trabajo
+---
+🎙️ G33K TEAM - Temporada 1, Episodio 32
+📺 ¡Suscríbete para más contenido tech!
 
-Y mucho mas!!
+#G33KTEAM #TechPodcast #Tecnología #IA #Desarrollo</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:YMCWOLzaIGQ</guid>
+      <title>G33K TEAM - S1E31 | Caída de Internet: ¿Culpa de Cloudflare? + CVE en React 🤯💣</title>
+      <link>https://www.youtube.com/watch?v=YMCWOLzaIGQ</link>
+      <pubDate>Sat, 06 Dec 2025 05:32:05 GMT</pubDate>
+      <description>¡Semana 29 del G33K TEAM! Esta semana ha sido intensa: caída masiva de servicios (Cloudflare, GitHub, Zoom), un CVE crítico en React Server Components, y reflexiones profundas sobre trabajar en corporates vs empresas pequeñas.
 
-Nuestros geeks comparten casos de uso reales y experiencias prácticas para implementar estas tecnologías en tu día a día, con especial énfasis en cómo Second Me está creando un nuevo paradigma de identidad digital que representa en lugar de reemplazar al usuario.
-#InteligenciaArtificial #ComputaciónCuántica #Automatización #G33KTEAM #SecondMe</description>
-      <pubDate>2025-03-23T10:12:00+00:00</pubDate>
-      <link>https://www.youtube.com/watch?v=5G9As2LuS9Q</link>
-      <enclosure url="https://podcast.g33k.team/videos/5G9As2LuS9Q.mp3" length="100000000" type="audio/mpeg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>No</itunes:explicit>
-      <itunes:image href="https://i2.ytimg.com/vi/5G9As2LuS9Q/hqdefault.jpg"/>
+Además, hablamos de Chema Alonso en Cloudflare, las 4 capas de la IA según Google, y por qué el dinero nunca debe ser el fin sino el medio. ¡No te lo pierdas!
+
+⏱️ CAPÍTULOS:
+0:00 🎙️ Caída Masiva: Zoom, GitHub y Cloudflare
+7:32 ⚠️ React Server Components: CVE grave
+15:48 ☁️ El WAF de Cloudflare: ¿Qué pasó?
+27:10 👨‍💼 Chema Alonso: El influencer de seguridad
+37:55 🏢 Trabajar en la Corporate: Pros y Contras
+48:33 🤖 Google: IA en 4 capas
+57:20 ⚖️ Equilibrio: Genios vs Vida Personal
+1:10:15 💰 El Dinero No es el Fin: ¡Ikigai!
+
+---
+🎙️ G33K TEAM - Temporada 1, Episodio 31
+📺 Suscríbete para más contenido tech!
+
+#G33KTEAM #Cloudflare #ReactJS #CVE #TechPodcast #IA #Google #Corporates</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:ut9FDl0vFh4</guid>
+      <title>⚡ Black Friday Tech: ¿Ofertas reales? 🤯 Descubre sendy.co y una IA que te resume TODO 🚀</title>
+      <link>https://www.youtube.com/watch?v=ut9FDl0vFh4</link>
+      <pubDate>Sat, 29 Nov 2025 05:20:27 GMT</pubDate>
+      <description>Esta semana volvemos con el equipo al completo y una conversación 🔥 que no te querrás perder sobre tech, productividad y las ofertas más REALES del Black Friday.
+
+En este episodio especial, nos reunimos con Aitor, Néstor y Tete, quien nos trae un update desde Pozo Blanco después de su charla sobre 'Clock Cot + Backlog MD' en WordPress Connect. Un encuentro cargado de novedades y análisis sobre el panorama tech actual, donde no falta el humor y las experiencias de viaje internacionales.
+
+Con el Black Friday en pleno apogeo, debatimos sobre la calidad de las ofertas tech de este año. La conclusión: ¡la mayoría son lamentables para hardware! Sin embargo, la verdadera joya está en los productos intangibles. Exploramos cómo las suscripciones y los cursos online son los verdaderos beneficiados, destacando una oferta especial de sendy.co, una potente herramienta para automatización de newsletters y email marketing, compatible con Amazon SES. Ideal para montar tus propias campañas de bajo coste sin sacrificar funcionalidades como automatizaciones y creación de campañas detalladas.
+
+Pero la conversación no termina ahí. Presentamos una herramienta innovadora que está dando de qué hablar: Get Recall. Este servicio integra múltiples fuentes de datos (vídeos de YouTube, noticias del periódico, cualquier cosa que hayas marcado navegando) y utiliza IA para remixar y resumir el contenido. Imagina un inbox potenciado con IA que te ofrece insights clave, resúmenes de audio de vídeos largos o explicaciones concisas de cualquier tema. ¡Transforma cómo consumes información y saca el máximo provecho de cada contenido!
+
+🚀 Puntos clave del episodio:
+    📍 Reencuentro del equipo: Aitor de luna de miel, Néstor de Miami y Tete tras su charla en WordPress Connect.
+    📉 Black Friday Tech: Análisis crítico de ofertas tech y la decepción en hardware.
+    💡 Oportunidades intangibles: Cursos, suscripciones y herramientas como sendy.co para newsletters y automatización con Amazon SES.
+    🤖 Get Recall: Descubre esta IA que agrupa y resume contenido de diversas fuentes (YouTube, noticias, web) para darte insights y digests personalizados.
+    🎯 Productividad Tech: Optimiza tu consumo de información y flujos de trabajo con IA.
+
+🔗 Recursos mencionados:
+    sendy.co: [LINK]
+    Get Recall: [LINK]
+
+#IA #BlackFridayTech #Productividad #EmailMarketing #TechGadgets #Automatizacion #WordPressConnect #TechPodcast
+
+⏱️ CAPÍTULOS:
+0:00 Video completo</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:YX7Dk9fJSOA</guid>
+      <title>G33K TEAM - S1E29 | Solución Geek para Pies Fríos: Alfombras Eléctricas 💻🦶</title>
+      <link>https://www.youtube.com/watch?v=YX7Dk9fJSOA</link>
+      <pubDate>Sat, 22 Nov 2025 05:17:20 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenida y el frío que pela
+2:00 Pies helados: La solución geek
+3:03 La alfombra eléctrica: Link y precio
+4:04 Así es la alfombrilla calefactable
+20:51 Novedades del mundo geek
+37:38 Gadgets y tendencias tech
+54:25 Tu pregunta, nuestra solución
+1:11:12 Conclusiones y cierre
+
+¡Adiós pies helados! Descubre el secreto mejor guardado de los devs para mantener la productividad en el setup más frío.
+
+En este emocionante episodio número 27 de "Geek Talk", nuestros anfitriones Oriol (el arquitecto del equipo) y Tete (el Smarttech) vuelven a estar solos en directo, compartiendo risas y soluciones prácticas para el día a día. Aunque el clima puede ser impredecible, con "viento alucinante y frío que pela" o "calor pero pies helados", la constante es la búsqueda de confort mientras se trabaja frente al ordenador.
+
+La conversación gira en torno a un problema universal en oficinas y home offices: los pies congelados mientras el resto del cuerpo está a una temperatura agradable. Tete revela la joya de la corona: la alfombra eléctrica que le recomendó a Oriol el año pasado, una solución ingeniosa y de bajo coste para mantener los "piececitos" calientes durante largas sesiones de código o trabajo. Comparten la experiencia de intentar encontrar y compartir el link de Amazon con la audiencia, detallando precios y características.
+
+Exploran las especificaciones de estas alfombras o alfombrillas calefactoras, discutiendo rangos de precios (desde 23€ hasta 85€, con opciones entre 30-40€), el consumo energético (alrededor de 70W), y la practicidad de un dispositivo que, con una inversión mínima, transforma por completo la experiencia en tu estación de trabajo. Es una mejora de calidad de vida que todo geek o programador debería considerar.
+
+🔑 Puntos clave del episodio:
+*   🎙️ Episodio #27 de Geek Talk con Oriol (Arquitecto) y Tete (Smarttech).
+*   🥶 El problema recurrente de los pies fríos en setups de oficina y programación.
+*   💡 La solución definitiva: Alfombras/Alfombrillas calefactoras eléctricas.
+*   💰 Análisis de precios, tipos y eficiencia energética (bajo consumo).
+*   🛒 Consejos para encontrar el link y el modelo ideal en Amazon para tu confort.
+*   🚀 Un upgrade de confort esencial y de bajo coste para tu espacio de trabajo.
+
+#GeekTalk #TechLife #SetupOficina #AlfombraElectrica #Programacion #ConfortTech #SmartTech #ProductividadDev</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:OvE-UR2q4dY</guid>
+      <title>G33K TEAM - S1E28 | Hackathons, OpenAI en Miami y el Índice Pizza del Pentágo...</title>
+      <link>https://www.youtube.com/watch?v=OvE-UR2q4dY</link>
+      <pubDate>Sat, 15 Nov 2025 05:12:19 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 G33K TEAM: Saludos y ausencias
+1:01 Néstor: Hackathon en Miami y OpenAI
+3:02 El Índice Pizza del Pentágono
+18:41 Análisis de tendencias tech
+34:20 Casos de uso de la IA
+49:59 Herramientas y desarrollo geek
+1:05:38 Conclusiones y despedida
+
+¡Prepárense para una dosis extra de intensidad tech porque en este episodio de Geek Talk, la energía está a tope y los desafíos se multiplican!
+
+Esta semana, el equipo de Geek Talk se reúne con Tete y Néstor al frente, lamentando la ausencia de Itor, quien disfruta de su luna de miel, y la misteriosa desaparición de Jesús. Tete nos pone al día después de su ausencia la semana pasada, pero es Néstor quien realmente enciende la conversación con los preparativos de su inminente viaje.
+
+Néstor se prepara para una brutal “semana de aceleración” en Miami, Florida. Este no es un viaje cualquiera, sino un hackathon intensivo en los headquarters de Southern Glaciers, uno de los distribuidores de licor más grandes de Estados Unidos. Estarán colaborando con pesos pesados de la industria como OpenAI, Atlassian, Fastly y más, con jornadas que literalmente implican “dormir en la oficina” y “trabajar como monos”. El objetivo: experimentar a fondo con OpenAI y abordar las complejas necesidades del cliente, prometiendo una semana de desarrollo y experimentación al límite.
+
+Entre risas y el shock de la intensidad que le espera a Néstor, el equipo se desvía hacia una curiosa anécdota: el famoso “Índice de Pizzas Delivery” del Pentágono. Una divertida y reveladora historia sobre cómo el aumento de pedidos de pizza puede, supuestamente, inferir eventos significativos (como la guerra de Irak), llevando a una correlación humorística con las posibles consecuencias del consumo de licor en el intenso hackathon de Néstor. Un debate geek sobre inferencia causal y datos atípicos.
+
+Temas clave discutidos:
+*   🎙️ El equipo de "Geek Talk" de la semana, ausencias y regresos.
+*   🚀 La épica "Semana de Aceleración" de Néstor en Florida con gigantes tech como OpenAI y Atlassian.
+*   💡 Experimentos intensivos con OpenAI y desafíos de un hackathon extremo.
+*   🍕 La fascinante historia del "Índice de Pizzas Delivery" cerca del Pentágono como indicador de eventos importantes.
+*   😂 Humor geek sobre correlaciones de datos, inferencia causal y predicciones inesperadas.
+
+#GeekTalk #TechPodcast #Hackathon #OpenAI #Atlassian #FloridaTech #SoftwareDevelopment #DataScience</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:y4rbCN_X1kg</guid>
+      <title>G33K TEAM - S1E27 | Gestionando Expectativas de Clientes en Proyectos Tech 🚀</title>
+      <link>https://www.youtube.com/watch?v=y4rbCN_X1kg</link>
+      <pubDate>Sat, 08 Nov 2025 05:34:07 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenidos, Geeks y ausencias
+0:12:00 Clientes tech: Tipos y localizaciones
+0:26:00 El arte de gestionar expectativas
+0:40:00 Comunicación clave con el cliente
+0:54:00 Scope creep y cambios inesperados
+1:08:00 Cultura y clientes globales
+1:19:00 Consejos finales y aprendizajes
+
+En el vertiginoso mundo tech, ¿cómo navegamos entre las promesas de venta y la cruda realidad del desarrollo? Bienvenidos a una nueva entrega de Geek Talk, nuestra semana 25, donde Néstor y Aitor nos acompañan para desmenuzar uno de los mayores desafíos en el sector: trabajar con clientes. Desde las ausencias de Tete y Jesús hasta la dinámica habitual de desviaciones, esta charla promete ser tan impredecible como fascinante.
+
+El debate principal de hoy gira en torno a la gestión de expectativas de clientes con geolocalizaciones y envergaduras muy diversas. Exploramos cómo las promesas 'over expectations' de marketing o ventas pueden chocar frontalmente con la viabilidad técnica. ¿Qué haces cuando un cliente ya viene con la solución 'comprada' en mente, intentando saltarse la esencial fase de consultoría?
+
+Con la perspectiva de Aitor (clientes en España e Italia), Néstor (clientes 'world wide' y de gran calibre) y el anfitrión (Europa, clientes locales), analizamos las complejidades de estas interacciones. Descubre las anécdotas y estrategias para alinear la visión del cliente con la capacidad real de tu equipo dev, y cómo la procedencia cultural puede añadir un giro inesperado a la ecuación.
+
+En este episodio de Geek Talk, abordamos:
+🚀 Over-expectations: El choque entre ventas y realidad técnica.
+💡 Consultoría vs. Soluciones Preconcebidas del Cliente.
+🎯 Gestión de expectativas en proyectos tech.
+🌍 El impacto de la diversidad geográfica en la relación con clientes.
+
+#GeekTalk #TechPodcast #ClientManagement #SoftwareDev #ProjectManagement #Consulting #DevLife #ExpectationManagement</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:yJT-Tpmg3tQ</guid>
+      <title>G33K TEAM - S1E26 | Seguridad IA en Pymes: Claude Skills &amp; LLMs en Local 🤖🔒</title>
+      <link>https://www.youtube.com/watch?v=yJT-Tpmg3tQ</link>
+      <pubDate>Sat, 01 Nov 2025 05:40:29 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Saludos y anécdotas del equipo
+2:01 Seguridad IA en Pymes: Introducción
+13:00 Demo: Claude Skills en acción
+30:00 LLMs en Local: Retos y ventajas
+48:00 Control de datos y privacidad
+65:00 Estrategias de IA para Pymes
+80:00 Preguntas y conclusiones finales
+
+¡Geeks, bienvenidos a una nueva edición de Geek Talk! Tras una divertida anécdota de Halloween que casi nos hace explotar de la risa 👻, nos sumergimos de lleno en el futuro de la Inteligencia Artificial con dos temas candentes.
+
+Primero, nuestro compañero Aor nos trae una fascinante demo sobre las nuevas 'Skills' de Claude AI. Descubriremos cómo estas capacidades, definidas en ficheros `skills.md` con su nombre, descripción y tipo de licencia, están revolucionando la forma en que las empresas pueden integrar comunicaciones internas y otras funciones avanzadas de IA. ¡Una mirada profunda a la estructura y utilidad de esta herramienta emergente! 💡
+
+Luego, de la mano de Teter, abordamos una preocupación real y creciente para muchas empresas: la seguridad de los datos con los Large Language Models (LLMs). Discutimos el caso de una PYME española que busca soluciones de IA en local para proteger su información sensible. ¿Es posible tener la potencia de la IA sin que los datos corporativos 'pululen sin control' por la nube? Exploramos la importancia de las implementaciones on-premise y los desafíos de mantener la privacidad y seguridad de los datos en el ecosistema de la IA. 🛡️💼
+
+Acompáñanos en esta conversación vital sobre innovación, seguridad y las decisiones estratégicas que tu empresa debe tomar en la era de la IA.
+
+#GeekTalk #ClaudeAI #SkillsAI #LLMLocal #DataSecurity #AIPrivacy #TechPodcast #OnPremiseAI</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:_NWvViZ518g</guid>
+      <title>G33K TEAM - S1E25 | ADK, PKI Manager y la Obligación del SSL 🌐🔒</title>
+      <link>https://www.youtube.com/watch?v=_NWvViZ518g</link>
+      <pubDate>Sat, 25 Oct 2025 04:39:27 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenida y noticias G33K
+13:50 Herramienta de desarrollo propia
+27:40 ADK: Agent Development Kit
+41:30 Explorando PKI Manager
+55:20 La Obligación del SSL
+1:09:10 Preguntas, conclusiones y cierre
+
+Nueva descripcion de prueba</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:GRgIdPuxlRo</guid>
+      <title>G33K TEAM - S1E24 | Endor: Sandbox para Agentes AI con WebAssembly 🤖</title>
+      <link>https://www.youtube.com/watch?v=GRgIdPuxlRo</link>
+      <pubDate>Sat, 18 Oct 2025 04:38:28 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenida y Presentaciones
+0:12:00 ¿Qué es Endor? La visión
+0:24:00 WebAssembly: Potenciando Endor
+0:36:00 Agentes AI y Sandbox seguro
+0:48:00 Implementación y Retos Técnicos
+1:00:00 Endor y el Proyecto Robert
+1:12:00 Preguntas, Futuro y Despedida
+
+¿Listos para desvelar los secretos detrás de la ejecución segura de código y la próxima ola de agentes inteligentes?
+
+En este episodio especial de Geek Talk, nuestros anfitriones Uriol (arquitectura), Tete (Martech) y Aor (automatización y sistemas) nos traen a dos invitados de lujo: Ángel (CTO) y Rafa, ambos cofundadores del innovador proyecto Endor. Conocido por su extensa experiencia en sistemas desde los 16 años, Aor nos introduce a estos "personajes superinteresantes" que prometen una inmersión profunda en tecnología de vanguardia.
+
+Descubre Endor, un proyecto emergente que ofrece un sandbox de ejecución de comandos para agentes, diseñado para proteger tus sistemas de posibles interacciones destructivas. Ángel, con su vasta experiencia full-stack desde el frontend hasta Kubernetes, nos cuenta cómo la idea de Endor surgió de su espíritu emprendedor hace poco más de un año. Rafa, un veterano del software libre (KDE, Docker, Kubernetes) y ahora inmerso en Web Assembly y agentes de IA, añade la perspectiva de cómo Endor y su subproyecto "Robert" encajan en el panorama actual de la programación. Exploraremos el origen de Endor, su génesis en el ámbito de Web Assembly dentro de VMware, y su enfoque en el backend para nuevas funcionalidades.
+
+Key points:
+*   🚀 Descubre Endor: un proyecto innovador de sandbox para ejecución de comandos de agentes.
+*   🤖 Conoce a Ángel (CTO) y Rafa, cofundadores de Endor, y sus trayectorias en tech.
+*   ⚙️ Exploramos la importancia de WebAssembly en el desarrollo de Endor y sus funcionalidades.
+*   💡 Profundiza en el concepto de "sandbox" para una ejecución de código segura y eficiente.
+*   🛠️ El origen de Endor: desde VMware hasta el emprendimiento, con foco en el backend.
+*   ⚡ Mención del subproyecto "Robert" y su relación con el "umbrella" de Endor.
+
+#GeekTalk #EndorProject #WebAssembly #TechSandbox #AgentesIA #DevOps #SoftwareLibre #BackendDev</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:k_l1V57qXh4</guid>
+      <title>G33K TEAM - S1E23 | Futuro Tech: AI, Novedades Gadget y Gaming 🤖🎮</title>
+      <link>https://www.youtube.com/watch?v=k_l1V57qXh4</link>
+      <pubDate>Sat, 27 Sep 2025 04:27:10 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Inicio y presentación
+3:00 Monotema: Cloudflare y aniversario
+20:00 Cloudflare: Novedades y retos
+37:00 Futuro Tech: AI y Tendencias
+54:00 Novedades Gadget y Gaming
+1:11:00 Despedida y Reflexiones</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:VyyV3Jfb54A</guid>
+      <title>G33K TEAM - S1E22 | Tendencias Tech 2024: IA, Gadgets y el Futuro 🤖📱</title>
+      <link>https://www.youtube.com/watch?v=VyyV3Jfb54A</link>
+      <pubDate>Sat, 20 Sep 2025 04:08:31 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Inicio, Saludos y Feedback
+10:30 Tendencias de IA en 2024
+21:00 Gadgets Destacados del Año
+31:30 El Futuro de la Tecnología
+42:00 Predicciones y Retos Tech
+52:30 Reflexiones Finales y Despedida</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:ln-mHxbKOfI</guid>
+      <title>G33K TEAM - S1E21 | Help Desk OS &amp; Productividad: ¡Gestión TOP! 🛠️⏰</title>
+      <link>https://www.youtube.com/watch?v=ln-mHxbKOfI</link>
+      <pubDate>Sat, 13 Sep 2025 04:43:25 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenida y presentación del equipo
+2:02 El tema de hoy: Gestión de Tickets
+3:03 OS Ticket: Una solución consolidada
+15:00 Comparando sistemas de Help Desk
+30:00 Flujos de trabajo y automatización
+50:00 Estrategias de productividad TOP
+1:10:00 Preguntas y cierre del episodio
+
+Con Oriol Rius, Tete y Aitor Roma, el equipo se reúne para una sesión cargada de herramientas y reflexiones. Aitor nos guía por el universo del software de gestión de tickets open-source, mientras Oriol y Tete abren un debate sobre productividad, el valor del tiempo y la disciplina.
+
+🛠️ Sistemas de Gestión de Tickets (Open Source)
+Aitor Roma presenta una selección de herramientas de help desk para gestionar la comunicación con clientes, desde las más veteranas hasta las más modernas y omnicanal.
+
+    osTicket: Una solución veterana y muy madura, escrita en PHP y auto-alojable. Aunque su interfaz es algo anticuada, es un sistema robusto y ampliamente utilizado con una gran comunidad.
+    Hesk: Otra alternativa basada en PHP, también auto-alojable, que se presenta como una opción más moderna y actualizada que osTicket.
+    OTOBО: Un fork de OTRS que funciona sobre Python. Nació cuando OTRS cambió su modelo a uno menos abierto. OTOBО se centra en mejorar la interfaz gráfica y la experiencia de usuario, manteniendo la potencia del sistema original.
+    FreeScout: Un help desk open-source basado en PHP y Laravel. Su interfaz recuerda a un gestor de correo, haciéndolo muy intuitivo. Funciona con un sistema de módulos que permiten añadir funcionalidades extra (algunos de pago).
+    Zammad: Una herramienta muy completa que soporta múltiples canales de comunicación (web, formularios, email, SMS, redes sociales). Permite gestionar todo desde un mismo panel y ofrece automatizaciones y estadísticas.
+    Chatwoot: Una solución omnicanal que integra conversaciones de WhatsApp, Telegram, Instagram, Facebook y más en una sola bandeja de entrada. Es ideal para automatizaciones y se integra con herramientas como WAHA y n8n.
+
+🤔 Productividad: ¿Herramientas o Hábitos?
+El debate sobre "time tracking" abrió una conversación más profunda sobre la productividad.
+
+    Tiempo vs. Vida: Oriol plantea que la frase "el tiempo es dinero" es una trampa. El tiempo es vida, un recurso finito que no se acumula, a diferencia del dinero. La clave está en cómo administramos ese recurso.
+    El Mito del Multitasking: Somos "monohilo". No podemos hacer dos tareas a la vez de forma literal, solo cambiar rápidamente entre ellas. La verdadera productividad radica en enfocarse.
+    Procesos sobre Herramientas: Para ser productivo, lo fundamental no es la herramienta (Toggl, Clockify, etc.), sino tener un proceso o hábito. Repetir un proceso permite medirlo, mejorarlo y, eventualmente, automatizarlo o delegarlo.
+
+🔗 Enlaces mencionados:
+
+    osTicket: https://osticket.com
+    Hesk: https://www.hesk.com
+    OTOBО: https://otobo.io/
+    FreeScout: https://freescout.net/
+    Zammad: https://zammad.org/
+    Chatwoot: https://www.chatwoot.com/
+    Kimai: https://www.kimai.org/es/
+    SuperProductivity: https://super-productivity.com/
+    The six DS: https://www.diamandis.com/blog/6-ds-exponentials</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:PRnEy93uZ0M</guid>
+      <title>G33K TEAM - S1E20 | WAHA, n8n &amp; Webhooks Seguros: Dev &amp; IA al Límite 🚀</title>
+      <link>https://www.youtube.com/watch?v=PRnEy93uZ0M</link>
+      <pubDate>Sat, 06 Sep 2025 05:36:45 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenidos y novedades del Team
+10:30 Introducción a Webhooks y n8n
+22:00 WAHA: Integrando WhatsApp Business
+35:00 Automatizaciones avanzadas n8n
+48:00 Webhooks Seguros: Seguridad clave
+1:01:00 Dev &amp; IA al Límite: Casos reales
+1:10:00 Preguntas, conclusiones y despedida
+
+Con Néstor “desde el Burger del aeropuerto”, Tete y Aitor, vuelve el show tras el veranito con fibra nueva, móviles migrados a medias… y un montón de ideas prácticas para construir mejor (y romper menos).
+
+🛠️ WhatsApp sin dramas: alternativa a Evolution API
+Aitor trae WAHA como alternativa robusta cuando Evolution API sufre por cambios en Baileys.
+✅Soporta varios engines (WebJS, NOWEB, GoWS, Venom –obsoleto–) → puedes cambiar de motor sin modificar la API.
+✅ Gestión de grupos y canales (punto flojo en Evolution).
+✅ Integración con n8n y Typebot.
+Caso real: canal de WhatsApp → sincronizado a Telegram + resumen semanal automático.
+
+⚙️ n8n está bien… pero no para todo
+Debate “no-code vs low-code”: el 80% va con nodos, el 20% exige microservicios propios.
+• Metadatos de MP3 o cálculos geo: mejor una API en Python que forzar n8n.
+• Scraping serio: headless + cron en servidor.
+• Tip: para convertir páginas a Markdown, into.md evitó los temidos HTTP 451 de r.jina.
+
+🛡️ Protege tus webhooks (y tus nervios)
+Aitor ha desarrollado una aplicación para proteger los webhooks de n8n usando Cloudflare Workers: añade rate-limit, deduplicación y colas para absorber picos de tráfico y mitigar ataques DDoS.
+🚀 Despliegue exprés y sin infraestructura extra… con el recordatorio de no depender ciegamente de un único SaaS.
+
+👉 Enlace: Protegiendo Webhooks de n8n con Cloudflare
+
+🧩 IA que no se desmadra: Backlog MD + ADR/PRD
+Probamos Backlog MD para orquestar desarrollo con IA:
+• Kanban (To-Do / In-Progress / Done) en CLI/Web.
+• PRDs y ADRs versionados en el repo para mantener decisiones y revertir tareas mal hechas.
+• Mix de modelos: Claude Opus para partir tareas, Claude Sonnet para picar código.
+
+🏷️ POML, el “HTML de los prompts”
+Aitor explica POML (Prompt Orchestration Markup Language): prompts con etiquetas + referencias a ficheros externos (PRDs, ADRs, datasets). Resultado: plantillas reutilizables, contexto portable y menos copiar/pegar.
+
+🧱 “By-framework coding”
+Para apps mantenibles y que la IA no se pierda: usa frameworks maduros (ej. Frappe, Filament PHP/Laravel). Decisión registrada como ADR y la generación de código es más estable.
+
+📣 Agenda &amp; comunidad
+• Tete lanza curso de Automatización con IA para SEO/SEM (VPS, Docker, APIs y LLMs locales).
+• Néstor hablará en Global Software Architecture Summit (Barcelona, 13–15 oct).
+
+🔗 Enlaces mencionados:
+
+    WAHA Engines: https://waha.devlike.pro/
+    Archon: https://github.com/coleam00/Archon
+    Backlog MD: https://github.com/MrLesk/Backlog.md
+    Claude subagents collection: https://github.com/davepoon/claude-code-subagents-collection.git
+    ADRs: https://github.com/joelparkerhenderson/architecture-decision-record
+    POML (Microsoft): https://microsoft.github.io/poml/stable/
+    into.md (HTML → Markdown): https://into.md
+    App de Aitor – Protegiendo webhooks de n8n con Cloudflare: https://comunidad-n8n.com/blog/protegiendo-webhooks-n8n-cloudflare
+    Frappe Framework: https://frappeframework.com/
+    Filament (Laravel): https://filamentphp.com/</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:8Ga3dRR3LoU</guid>
+      <title>G33K TEAM - S1E19 | Tech Talk: Gadgets, Futuro y Más Geek 🎧</title>
+      <link>https://www.youtube.com/watch?v=8Ga3dRR3LoU</link>
+      <pubDate>Sat, 05 Jul 2025 04:18:09 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenida y Presentaciones
+10:00 El Hugo: Alternativa Segura a WeTransfer
+22:00 Hellchecks: Monitorización de Crons
+34:00 Gadgets y Novedades Tecnológicas
+46:00 Tendencias y Futuro de la Tecnología
+58:00 Ciberseguridad: Retos y Consejos
+1:06:00 Despedida y Últimas Reflexiones</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:YZm5MfNHmM0</guid>
+      <title>G33K TEAM - S1E18 | Deep Dive Tech: IA y Gadgets Futuro 🧠✨</title>
+      <link>https://www.youtube.com/watch?v=YZm5MfNHmM0</link>
+      <pubDate>Sat, 28 Jun 2025 04:25:59 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Introducción y Saludos
+5:00 Preparando los Temas del Día
+15:00 IA y el Rol de las Automatizaciones
+28:00 Deep Dive: El Cerebro Detrás de la IA
+41:00 Gadgets del Futuro: Aplicando la IA
+54:00 Tendencias y Retos de la IA
+67:00 Reflexiones y Próximos Pasos
+76:00 Despedida del G33K TEAM</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:ROm_WmHhHtc</guid>
+      <title>G33K TEAM - S1E17 | Novedades Tech: AI, Gadgets y el Futuro 🤖💡</title>
+      <link>https://www.youtube.com/watch?v=ROm_WmHhHtc</link>
+      <pubDate>Sat, 21 Jun 2025 04:09:27 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenida y saludos G33K TEAM
+1:03 La boda de Aitor y anécdotas
+2:03 La boda geek de Oriol
+3:03 Viajes del equipo y Néstor
+20:00 Novedades de IA y Futuro 🤖
+40:00 Gadgets tecnológicos y tendencias
+1:00:00 Despedida y próximos programas</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:Nokcujs3MEY</guid>
+      <title>G33K TEAM - S1E16 | El Pulso Tech: Noticias, IA y Gadgets ⚡🤖</title>
+      <link>https://www.youtube.com/watch?v=Nokcujs3MEY</link>
+      <pubDate>Sat, 14 Jun 2025 04:00:26 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenida y ausencias
+3:02 La agenda tech de hoy
+13:30 LLCP: Lo nuevo en tecnología
+24:00 Pangolín: El proyecto sorpresa
+34:30 P Chat GPT: La recomendación de Fátima
+45:00 Pyrogram y Teletón: Bots sin bots
+55:00 Despedida y próximos pasos</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:eZgX9FmCEZ4</guid>
+      <title>G33K TEAM - S1E15 | IA Explosiva: NimboxAI Studio, Codex &amp; Git MCP 🤯</title>
+      <link>https://www.youtube.com/watch?v=eZgX9FmCEZ4</link>
+      <pubDate>Sat, 07 Jun 2025 04:09:32 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenidos y Agenda del Día
+0:08:45 NBOX AI Studio: Crea y Transforma
+0:17:30 NBOX AI Studio: Face Swap y Flux
+0:26:15 Git MCP: Gestión de Proyectos Git
+0:35:00 IA Explosiva: Mi Experiencia con Codex
+0:43:45 Debatiendo sobre IA y Herramientas
+0:52:30 Despedida G33K TEAM
+
+En el episodio 13, Aitor y Oriol defienden el fuerte solos (¡otra vez imprevistos con el resto del equipo!) y nos traen un arsenal de herramientas de IA que te van a volar la cabeza.
+
+Aitor estrena NimboxAI Studio, su herramienta recién salida del horno que permite transformar, combinar y hacer face swap con imágenes usando FLUX.1 Kontext - el nuevo modelo de Black Forest Labs que va más allá del text-to-image tradicional y permite edición contextual preservando elementos únicos. Desde convertirte en un Muppet hasta restaurar fotos familiares antiguas, pasando por crear el perfecto LinkedIn shot de Taylor Swift (¡sí, en serio!).
+
+Nos muestran Git MCP en acción: conecta cualquier repositorio de GitHub directamente a Claude, Cursor, VS Code y más. ¿Necesitas entender código que no escribiste tú? Ahora puedes chatear directamente con el repo y que te explique todo.
+
+Oriol comparte su experiencia real con OpenAI Codex: un agente programador que trabaja dentro de contenedores Docker, hace pull requests automáticamente y tiene un proceso de razonamiento tan humanizado que puedes auditarlo paso a paso. 11 minutos para crear un simple archivo de licencia MIT, ¡pero qué proceso!
+
+También exploran Scira MCP Chat como alternativa open source a Chainlit , y Oriol nos cuenta su batalla épica (y fallida) intentando modificar WhisperX para mejorar la detección de idiomas.
+
+PD: Los problemas de conexión de Aitor siguen siendo legendarios, pero al final conseguimos ver todas las demos. ¡Un día le tiraremos un cable directo al datacenter más cercano!
+
+Enlaces mencionados:
+
+    NimboxAI Studio: https://nimboxaistudio.com
+    FLUX.1 Kontext: https://bfl.ai/models/flux-kontext
+    Git MCP: https://gitmcp.io
+    OpenAI Codex: https://openai.com/codex
+    Scira MCP Chat: https://github.com/zaidmukaddam/scira-mcp-chat
+    Chainlit: https://github.com/Chainlit/chainlit
+    WhisperX: https://github.com/m-bain/whisperX
+    This Person Does Not Exist: https://thispersondoesnotexist.com</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:PdRqXrDtVNU</guid>
+      <title>G33K TEAM - S1E14 | Desentrañando la IA: Chips, Ética y Tendencias 🧠⚡</title>
+      <link>https://www.youtube.com/watch?v=PdRqXrDtVNU</link>
+      <pubDate>Sat, 31 May 2025 04:24:34 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenidos a G33K TEAM!
+1:03 Novedades y la deslocalización
+3:04 Porfor.d: JS para crear binarios
+12:00 Desentrañando la IA: Introducción
+28:00 La batalla de los chips en la IA
+45:00 Ética y el futuro de la IA
+1:02:00 Tendencias avanzadas y conclusiones</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:EtGU0c6WUnA</guid>
+      <title>G33K TEAM - S1E13 | Tech Trends: IA, Gadgets y el Futuro Digital 🤖📱</title>
+      <link>https://www.youtube.com/watch?v=EtGU0c6WUnA</link>
+      <pubDate>Sat, 24 May 2025 04:25:53 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenida y Ajustes del Capítulo
+2:30 Saludos, Anécdotas y Viajes
+13:00 Las Últimas Tendencias Tech
+28:00 Profundizando en la Inteligencia Artificial
+43:00 Novedades y Gadgets del Momento
+58:00 El Futuro Digital y Sus Retos
+1:12:00 Conclusiones y Despedida</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:KbnGMjOuDWE</guid>
+      <title>G33K TEAM - S1E12 | Novedades Tech: AI, Gadgets y el Futuro 🤖🚀</title>
+      <link>https://www.youtube.com/watch?v=KbnGMjOuDWE</link>
+      <pubDate>Sat, 17 May 2025 04:38:47 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenida y Presentación del Equipo
+11:27 Novedades de la IA y Automatización
+22:54 Desarrollos en Código y Programación
+34:21 Tendencias en Infra y Arquitectura
+45:48 Gadgets y Tecnología Emergente
+57:15 El Futuro Tech: Predicciones y Debate
+1:08:42 Despedida y Próximo Capítulo</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:YjFIpSVB5KA</guid>
+      <title>G33K TEAM - S1E11 | Redis: ¡Recogida de cable histórica! 💾🔄</title>
+      <link>https://www.youtube.com/watch?v=YjFIpSVB5KA</link>
+      <pubDate>Sat, 03 May 2025 04:13:44 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenida y Presentaciones
+9:30 La Noticia: Redis vuelve a Open Source
+19:00 La polémica licencia anterior de Redis
+28:30 Impacto en empresas: El caso Appstash
+38:00 ¿Qué significa esta "recogida de cable"?
+47:30 El futuro de Redis y el Open Source
+57:00 Conclusiones y Despedida</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:TdkNfWCDe8k</guid>
+      <title>G33K TEAM - S1E10 | El Abuelo Cebolleta: Alberto Lozano, Leyenda del Hacking 👴💻</title>
+      <link>https://www.youtube.com/watch?v=TdkNfWCDe8k</link>
+      <pubDate>Sat, 26 Apr 2025 04:16:40 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenida G33K TEAM y Presentación
+8:55 Presentando a Alberto Lozano
+17:50 Hacking por placer: El Sueño Geek
+26:45 Batallas Tecnológicas de Ayer
+35:40 De los 80 a la Era Digital
+44:35 Hacking, Ética y Ciberseguridad
+53:30 La Vida del Hacker Jubilado
+1:02:25 Despedida y Reflexiones Finales</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:19prG_ZD8QI</guid>
+      <title>G33K TEAM - S1E9 | ¡Ayúdanos a hacer live en LinkedIn! 🔗🎙️</title>
+      <link>https://www.youtube.com/watch?v=19prG_ZD8QI</link>
+      <pubDate>Sat, 12 Apr 2025 04:36:55 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenida y Presentación del Equipo
+1:45 Avisos Importantes y Vacaciones
+2:45 ¡Ayúdanos a hacer live en LinkedIn!
+24:45 Estrategias y Retos del Live Stream
+46:45 Debate Tech: IA, Infra y Desarrollo
+1:08:45 Preguntas y Comunidad Geek
+1:15:00 Cierre y Despedida</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:uSh9T5QTXNw</guid>
+      <title>G33K TEAM - S1E8 | Noches de IA: Agentes Educativos, N8N &amp; Dev Extremo 🤖💡</title>
+      <link>https://www.youtube.com/watch?v=uSh9T5QTXNw</link>
+      <pubDate>Sat, 05 Apr 2025 04:43:14 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenida y Novedades del G33K Team
+1:02 Agente Educativo de IA: Voz y LLM
+3:04 N8N: Restyling Web y Blog Colaborativo
+23:00 Desarrollo Extremo: Desafíos y Herramientas
+46:00 Explorando Agentes de IA Avanzados
+1:05:00 Conclusiones y Próximo Episodio
+
+🎙️ 𝐆𝟑𝟑𝐊 𝐓𝐄𝐀𝐌 – 𝐂𝐚𝐩í𝐭𝐮𝐥𝐨 𝟔 | 𝐓𝐞𝐦𝐩𝐨𝐫𝐚𝐝𝐚 𝟏
+
+¡Bienvenidos al sexto episodio de Geek Talks!
+
+En este capítulo, 𝐉𝐞𝐬ú𝐬, 𝐓𝐞𝐭𝐞 𝐲 𝐀𝐢𝐭𝐨𝐫 se sumergen en el futuro del desarrollo impulsado por inteligencia artificial y agentes inteligentes.
+
+📌 𝐓𝐞𝐦𝐚𝐬 𝐝𝐞𝐬𝐭𝐚𝐜𝐚𝐝𝐨𝐬:
+
+⭐ Cómo crear agentes conversacionales con voz en tiempo real
+⭐ Agentes con interfaz visual y frameworks como 𝐄𝟐𝐁, 𝐈𝐧𝐟𝐢𝐧𝐢𝐭𝐞𝐘𝐨𝐮, 𝐋𝐢𝐯𝐞𝐊𝐢𝐭 y 𝐖𝐢𝐧𝐝𝐬𝐮𝐫𝐟
+⭐ Reflexiones sobre backend, frontend e infraestructura en la nueva ola de desarrollo IA
+⭐ OpenAI Paperbench: nuevo benchmark para modelos de lenguaje
+⭐ Herramientas y plataformas clave para desarrolladores que trabajan con agentes
+⭐ El cambio hacia el modelo 𝐴𝑔𝑒𝑛𝑡-𝑎𝑠-𝑎-𝑆𝑒𝑟𝑣𝑖𝑐𝑒
+⭐ Análisis del nuevo modelo 𝐐𝐮𝐚𝐬𝐚𝐫 𝐀𝐥𝐩𝐡𝐚 en OpenRouter
+⭐ Opiniones reales y herramientas probadas por el equipo
+
+🔧 𝐇𝐞𝐫𝐫𝐚𝐦𝐢𝐞𝐧𝐭𝐚𝐬 𝐦𝐞𝐧𝐜𝐢𝐨𝐧𝐚𝐝𝐚𝐬:
+CouchDB · Cursor IDE · AI Studio (Gemini) · CapCut AI · Cline Bot · OpenRouter · Lovable.dev · Magic · 21st.dev
+
+📚 No olvides revisar la lista completa de recursos en el enlace dentro del vídeo.
+
+🎧 𝐄𝐬𝐜𝐮𝐜𝐡𝐚 𝐧𝐮𝐞𝐬𝐭𝐫𝐨 𝐩𝐨𝐝𝐜𝐚𝐬𝐭 𝐞𝐧 𝐭𝐮 𝐩𝐥𝐚𝐭𝐚𝐟𝐨𝐫𝐦𝐚 𝐟𝐚𝐯𝐨𝐫𝐢𝐭𝐚:
+
+🌐 Web del podcast: https://podcast.g33k.team
+Spotify · iVoox · Apple Podcasts · Amazon Music
+
+👉 Ú𝐧𝐞𝐭𝐞 𝐚 𝐥𝐚 𝐜𝐨𝐦𝐮𝐧𝐢𝐝𝐚𝐝:
+
+Telegram: https://t.me/g33k_team</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">yt:video:zcobSThCfHk</guid>
+      <title>G33K TEAM - S1E7 | Pies Calientes, Links y AI: ¡Las Novedades G33K! ♨️🚀</title>
+      <link>https://www.youtube.com/watch?v=zcobSThCfHk</link>
+      <pubDate>Sat, 29 Mar 2025 05:15:54 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Bienvenidos, Equipo G33K!
+1:50 Agenda G33K: ¡Los Temas de Hoy!
+2:20 Urial: La Solución a los Pies Fríos
+9:00 Néstor &amp; Urial: Los Links G33K
+18:00 Aitor: Automatización y OU
+29:00 Jesús: Omnimodo e Inteligencia Art.
+40:00 Tete: L-CHINE, Adapters y Cierre
+
+¿De qué hablamos en este episodio?
+🔥 El drama real: ¿Cómo evitar pies congelados mientras programamos?
+📱 Lynx: El nuevo framework de ByteDance que busca destronar a React Native.
+☕ Java: Su incursión en el mundo de la IA. Opiniones, debates y predicciones.
+🟣 OWL: Alternativa Open Source a Magnus para automatización de navegadores mediante Computer Vision.
+🤖 Modelos Omnimodales como GPT-4o, su funcionamiento y el impacto en el desarrollo de aplicaciones.
+💥 Caos en la ingeniería de software: estandarización, buenas prácticas y problemas recurrentes.
+🎙️ Anuncio especial: ¡Nuestro podcast ya está disponible en todas las plataformas!
+
+Links útiles:
+Lynx Framework → https://lynxjs.org/
+OWL - Automatización Open Source → https://github.com/camel-ai/owl
+🎧 Podcast Oficial → https://podcast.g33k.team
+
+Timestamps:
+00:00:00 – Presentación y saludos
+00:01:58 – Problema real: pies congelados
+00:06:55 – Lynx: el nuevo framework de ByteDance
+00:07:32 – Java e IA: ¿promesa o hype?
+00:10:05 – OWL: alternativa open source a Magnus
+00:12:19 – Modelos Omnimodales (GPT-4o y más)
+00:26:36 – El caos de la estandarización en desarrollo
+01:01:49 – ¡Ya tenemos podcast! Anuncio oficial
+01:08:52 – Cierre y despedida
+
+#G33KTEAM #Temporada1 #Capitulo5 #Lynx #ByteDance #OWL #OpenSource #ReactNative #Java #InteligenciaArtificial #GPT4o #Omnimodal #DevOps #Infraestructura #Scraping #PodcastTech #Programacion #SoftwareLibre #Geeks</description>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:IzsrwssT2ok</guid>
-      <title>Geek Talks - Capítulo 4 temporada 1</title>
-      <description>Turn your videos into live streams with https://restream.io</description>
-      <pubDate>2025-03-22T05:17:26+00:00</pubDate>
+      <title>G33K TEAM - S1E5 | Descubriendo Zen Browser: Vertical Tabs, AI &amp; Agentes 💡</title>
       <link>https://www.youtube.com/watch?v=IzsrwssT2ok</link>
-      <enclosure url="https://podcast.g33k.team/videos/IzsrwssT2ok.mp3" length="100000000" type="audio/mpeg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>No</itunes:explicit>
-      <itunes:image href="https://i2.ytimg.com/vi/IzsrwssT2ok/hqdefault.jpg"/>
-    </item>
-    <item>
-      <guid isPermaLink="false">yt:video:i3DIIoTF1f4</guid>
-      <title>G33K TEAM - Capítulo 3 temporada 1</title>
-      <description>🎙️ Geek Talks - Capítulo 3  
+      <pubDate>Sat, 22 Mar 2025 05:17:26 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Intro, presentaciones y contenidos
+3:40 Zen Browser: Tabs, AI &amp; Agentes
+17:00 El Periplo de Whisper (STT)
+30:00 Text-to-Speech: ElevenLabs y más
+39:00 Agent Zero: Framework de Agentes
+48:00 Gestión de Links con Readwise
+58:00 Secondme.io: Calendario inteligente
+1:07:00 Reflexiones finales y cierre
 
-🔥 ¡Bienvenidos al tercer capítulo de Geek Talks! 🚀  
-
-Hoy seguimos explorando herramientas y tecnologías clave que pueden optimizar nuestros flujos de trabajo y mejorar la eficiencia.  
-Hablamos sobre TypeScript en Go, una nueva implementación para ejecutar TypeScript en entornos nativos con mejor rendimiento; Gemini Deep Research, una exploración avanzada con modelos de Google; y Gemma 3, el nuevo modelo multimodal Open Source de Google, optimizado para tareas de IA.  
-También profundizamos en Cloudflare LaLiga Bypass, una automatización creada por *Aitor Roma* para garantizar la continuidad de negocio cuando Cloudflare bloquea accesos durante la transmisión de partidos de LaLiga. Además, exploramos LLMs TXT, herramientas para procesamiento de lenguaje natural, y analizamos los avances en TypeScript Native.  
-
-📌 No te lo pierdas y únete a nuestra comunidad para seguir aprendiendo juntos.</description>
-      <pubDate>2025-03-16T04:18:23+00:00</pubDate>
-      <link>https://www.youtube.com/watch?v=i3DIIoTF1f4</link>
-      <enclosure url="https://podcast.g33k.team/videos/i3DIIoTF1f4.mp3" length="100000000" type="audio/mpeg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>No</itunes:explicit>
-      <itunes:image href="https://i2.ytimg.com/vi/i3DIIoTF1f4/hqdefault.jpg"/>
-    </item>
-    <item>
-      <guid isPermaLink="false">yt:video:L_i6fZx4gHU</guid>
-      <title>G33K TEAM Capitulo 2 temporada 1</title>
-      <description>📺 G33K TEAM Capítulo 2 Temporada 1 🚀  #InteligenciaArtificial #Automatización #Desarrollo 
-
-¡Únete a nuestra comunidad! https://t.me/g33k_team
-
-¡El equipo de expertos en tecnología regresa con un episodio cargado de novedades! 🧠
-En este segundo capítulo, exploramos las últimas innovaciones en IA y desarrollo:
-
-Kaiban JS - Framework multiagente con tableros Kanban para visualizar flujos de IA 📊
-https://www.kaibanjs.com/
-Modelos de difusión LLM - La nueva revolución en procesamiento de lenguaje de Inception Labs ⚡
-https://www.inceptionlabs.ai/news
-Proxy Light de Brows - Automatización de navegadores con agentes inteligentes 🌐
-https://github.com/convergence-ai/proxy-lite
-Process Mining - Optimización de procesos empresariales con Celonis 📈
-https://www.celonis.com/
-Cerebras - Hardware especializado para acelerar el entrenamiento de IA 💻
-https://cerebras.ai/
-Scraping inteligente - Herramientas como GPT Crawler y Crow for AI 🔍
-https://github.com/BuilderIO/gpt-crawler
-https://github.com/banteg/crowforai
-Gestión de pestañas - Soluciones para el caos digital con Zen Browser 🗂️
-https://www.zen-browser.com/
-Consulta de certificados SSL - Información detallada sobre seguridad web
-https://crt.sh/
-
-Nuestros geeks comparten casos de uso reales y experiencias prácticas para implementar estas tecnologías en tu día a día.
-
-#InteligenciaArtificial #Automatización #Desarrollo #G33KTEAM</description>
-      <pubDate>2025-03-08T22:11:31+00:00</pubDate>
-      <link>https://www.youtube.com/watch?v=L_i6fZx4gHU</link>
-      <enclosure url="https://podcast.g33k.team/videos/L_i6fZx4gHU.mp3" length="100000000" type="audio/mpeg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>No</itunes:explicit>
-      <itunes:image href="https://i1.ytimg.com/vi/L_i6fZx4gHU/hqdefault.jpg"/>
+Turn your videos into live streams with https://restream.io</description>
     </item>
     <item>
       <guid isPermaLink="false">yt:video:yZKa6FRYF7c</guid>
-      <title>G33K TEAM Capitulo 2 temporada 1</title>
-      <description/>
-      <pubDate>2025-03-08T05:17:40+00:00</pubDate>
+      <title>G33K TEAM - S1E3 | Demasiados Temas Tech: Kaan JS, AI y Más 🚀🤯</title>
       <link>https://www.youtube.com/watch?v=yZKa6FRYF7c</link>
-      <enclosure url="https://podcast.g33k.team/videos/yZKa6FRYF7c.mp3" length="100000000" type="audio/mpeg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>No</itunes:explicit>
-      <itunes:image href="https://i2.ytimg.com/vi/yZKa6FRYF7c/hqdefault.jpg"/>
-    </item>
-    <item>
-      <guid isPermaLink="false">yt:video:sg32ulzTsMk</guid>
-      <title>G33K TEAM Capitulo 1 temporada 1</title>
-      <description>Bienvenidos al primer episodio de G33K TEAM, donde la innovación tecnológica se encuentra con el mundo real. En este capítulo inaugural, exploramos la intersección entre la inteligencia artificial, las estrategias de marketing digital y los principios de arquitectura de software que están transformando el panorama empresarial actual. Analizamos las últimas tendencias, compartimos casos de éxito y debatimos sobre cómo estas tecnologías están revolucionando la forma en que las empresas operan y se conectan con sus clientes. Acompáñanos en este viaje técnico donde descifraremos los componentes clave para construir soluciones tecnológicas escalables y efectivas en el mercado actual</description>
-      <pubDate>2025-03-05T10:36:10+00:00</pubDate>
-      <link>https://www.youtube.com/watch?v=sg32ulzTsMk</link>
-      <enclosure url="https://podcast.g33k.team/videos/sg32ulzTsMk.mp3" length="100000000" type="audio/mpeg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>No</itunes:explicit>
-      <itunes:image href="https://i4.ytimg.com/vi/sg32ulzTsMk/hqdefault.jpg"/>
+      <pubDate>Sat, 08 Mar 2025 05:17:40 GMT</pubDate>
+      <description>📑 CAPÍTULOS:
+0:00 Hola Geeks: Equipo y Temas Tech
+9:05 Néstor: El Misterio de los Links
+18:10 Jesús: LLM, Difusión y Proxy Bros
+27:15 Aitor: Kaan JS y Casos de Uso
+36:20 Tete: GPT Crawler y Web Scraping
+45:25 Uriol: El Challenge del Crawler API
+54:30 Reflexiones Finales y Cierre Geek</description>
     </item>
   </channel>
 </rss>

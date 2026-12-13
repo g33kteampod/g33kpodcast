@@ -27,7 +27,7 @@ svg { width: 1.2em; height: 1.2em; stroke: currentColor; fill: none; stroke-widt
 .wrap { width: min(87.5%, 1300px); margin-inline: auto }
 header, .hero { background: var(--red) }
 header nav, header a, .external, .button, .listen, .platforms a, .platforms div,
-.section-title, footer .wrap, #player .wrap { display: flex; align-items: center }
+.section-title, footer .wrap { display: flex; align-items: center }
 header nav {
   min-height: 82px;
   gap: clamp(22px, 3.2vw, 52px);
@@ -52,16 +52,38 @@ header a:hover, .platforms a:hover { text-decoration: underline }
   padding-block: clamp(44px, 4.1vw, 72px);
 }
 .sleeve h1 { width: 86%; align-self: end }
-.record {
+.deck {
   grid-area: 1 / 2 / 4 / 3;
   width: 98%;
   justify-self: end;
-  border-radius: 50%;
-  filter: drop-shadow(0 13px 10px rgb(65 10 0 / 32%));
-  animation: spin 24s linear infinite paused;
+  position: relative;
 }
-.playing .record { animation-play-state: running }
-@keyframes spin { to { transform: rotate(1turn) } }
+.vinyl {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  position: relative;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.vinyl:active { cursor: grabbing }
+.vinyl::before {
+  content: "";
+  position: absolute;
+  inset: 3%;
+  border-radius: inherit;
+  background: #461106;
+  transform: translate(var(--shift, 0), var(--lift, 3%));
+  filter: blur(18px);
+  opacity: .63;
+}
+.vinyl img, .vinyl canvas { position: absolute; pointer-events: none; inset: 0 }
+.vinyl canvas { width: 111.111%; height: 111.111%; inset: -5.555%; opacity: 0 }
+.rendered canvas { opacity: 1 }
+.rendered .vinyl img { visibility: hidden }
 .sleeve p {
   margin: clamp(20px, 2vw, 34px) 0;
   font-size: clamp(1.25rem, 1.95vw, 1.85rem);
@@ -89,7 +111,7 @@ header a:hover, .platforms a:hover { text-decoration: underline }
 .platforms div { min-height: clamp(96px, 8.3vw, 134px); justify-content: space-between }
 .platforms a { gap: .48em; font-weight: 745; font-size: clamp(1.06rem, 1.62vw, 1.54rem); letter-spacing: -.03em }
 .platforms img { width: 1.42em; height: 1.42em }
-.videos, footer, #player { background: var(--ink); color: var(--paper) }
+.videos, footer { background: var(--ink); color: var(--paper) }
 .cinema, .archive { padding-block: clamp(56px, 6vw, 104px) }
 .cinema { display: grid; align-items: center; grid-template-columns: 28% 65%; justify-content: space-between }
 .cinema h2 { width: 92% }
@@ -111,22 +133,75 @@ header a:hover, .platforms a:hover { text-decoration: underline }
 
 .section-title, footer .wrap { justify-content: space-between }
 .section-title h2 { width: min(56%, 475px) }
-.section-title { margin-bottom: 42px }
+.section-title { margin-bottom: 36px }
+[hidden] { display: none !important }
+#preference { font-weight: 680 }
+#platform { margin-left: 8px; padding: 11px; font: inherit; background: var(--paper); color: var(--ink); border: var(--rule) }
+.tools, #seasons, .search { display: flex; align-items: center }
+.tools { justify-content: space-between; gap: 12px; margin-bottom: 20px }
+#seasons { border: var(--rule) }
+#seasons button { min-width: 62px; padding: 10px 18px; font-weight: 720 }
+#seasons button+button { border-left: var(--rule) }
+#seasons button[aria-pressed=true] { color: var(--paper); background: var(--ink); border-color: var(--ink) }
+#seasons button:hover { color: var(--ink); background: var(--red) }
+#seasons button:focus-visible { outline-color: var(--ink) }
+.search { gap: 9px; border-bottom: 2px solid; padding: 8px 0 }
+.search input { font: inherit; background: none; border: 0; width: 14rem; min-width: 0; color: inherit }
+.search input::placeholder { color: #594f45 }
+#empty { padding: 44px 0; border-top: var(--rule) }
+#empty button { text-decoration: underline; font-weight: 700 }
 article {
   border-top: var(--rule);
-  padding-block: 27px;
-  display: grid;
-  grid-template-columns: auto 1fr auto;
+  display: flex;
   align-items: center;
-  column-gap: clamp(16px, 2vw, 36px);
+  gap: 20px;
 }
 article:last-child { border-bottom: var(--rule) }
+.episode {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2vw, 36px);
+  padding-block: 21px;
+  text-decoration: none;
+}
 h3 { font-weight: 725; font-size: clamp(1.25rem, 2.1vw, 2rem); letter-spacing: -.03em; line-height: 1.15; overflow-wrap: anywhere }
 .meta { font: bold .88rem/1.55 Menlo, monospace; margin-bottom: 7px; color: #594f45 }
-.toggle, .close, #player a[download] { display: grid; place-items: center }
-.toggle { width: 60px; aspect-ratio: 1; background: var(--red); border-radius: 50%; font-size: 22px }
-.toggle:hover, .toggle.active { background: var(--ink); color: var(--paper) }
-.notes { padding: 12px 0; text-decoration: underline; text-underline-offset: 4px; font-weight: 650 }
+.close { display: grid; place-items: center }
+.sleeve-art { position: relative; flex: 0 0 110px; height: 83px }
+.sleeve-art::before {
+  content: "";
+  position: absolute;
+  height: 97%;
+  aspect-ratio: 1;
+  background: url(assets/vinilo.webp) center / contain no-repeat;
+  top: 1.5%;
+  left: 15%;
+  transition: transform .42s cubic-bezier(.2,.8,.2,1);
+}
+.episode:is(:hover, :focus-visible) .sleeve-art::before { transform: translateX(14%) rotate(54deg) }
+.cover {
+  display: block;
+  overflow: hidden;
+  position: relative;
+  height: 100%;
+  aspect-ratio: 1;
+  color: var(--ink);
+  background: var(--red);
+  border: 1px solid var(--ink);
+}
+.cover[data-ink="1"] { background: var(--ink); color: var(--paper) }
+.cover[data-ink="2"] { background: var(--paper); color: var(--ink) }
+.cover.special { background: var(--red) url(assets/icon.svg) center / 85% no-repeat }
+.number { position: absolute; inset: 16% 9%; display: flex; gap: 4% }
+.number svg { flex: 1; min-width: 0; height: 100%; fill: currentColor; stroke: none }
+.track { min-width: 0; flex: 1 }
+.open-icon { flex-shrink: 0; width: 28px; height: 28px; transition: transform .2s ease-out }
+.episode:hover .open-icon { transform: translate(3px,-3px) }
+#more { margin: 30px auto 0 }
+#more:hover { background: var(--ink); color: var(--paper) }
+.notes { padding: 12px 0; text-decoration: underline; text-underline-offset: 4px; font-weight: 650; width: 110px }
 footer .wrap { padding-block: 42px }
 footer img { width: 216px }
 footer .external img { width: 25px; filter: invert(1) }
@@ -144,14 +219,25 @@ dialog h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); line-height: 1.1 }
 dialog .close { float: right; margin: -8px -8px 0 6px }
 .close { font-size: 1.25rem; width: 42px; height: 42px }
 #description { white-space: pre-line; overflow-wrap: anywhere; margin: 24px 0; line-height: 1.6 }
-#player { position: sticky; bottom: 0; border-top: 4px solid var(--red) }
-#player .wrap { padding-block: 14px; gap: 20px }
-#player strong { width: 31%; line-height: 1.2 }
-#player select { padding: 8px; background: var(--ink); color: var(--paper); font: inherit; border: 1px solid }
-html:has(#player:not([hidden])) { scroll-padding-bottom: 155px }
-audio { flex: 1; min-width: 0; height: 44px }
-#player a[download] { width: 40px; height: 40px }
-#audio-error { padding: 0 6% 14px; text-align: center }
+#destinations a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 4px;
+  text-decoration: none;
+  border-top: 1px solid;
+  font-weight: 740;
+}
+#destinations a:hover { background: var(--red) }
+#destinations img { width: 23px; height: 23px }
+#destinations small { display: flex; align-items: center; gap: 5px; margin-left: auto; font-weight: 550 }
+dialog:has(details[hidden]) #destinations { margin-top: 24px }
+dialog details { margin: 20px 0 }
+dialog summary { cursor: pointer; font-weight: 690 }
+dialog[open] { animation: reveal .22s ease-out }
+@keyframes reveal { from { transform: translateY(14px); opacity: .6 } }
+.remember { display: flex; align-items: center; gap: 10px; margin-top: 24px }
+.remember input { width: 20px; height: 20px; accent-color: var(--ink) }
 
 @media (max-width: 970px) {
   .wrap { width: 91% }
@@ -169,8 +255,9 @@ audio { flex: 1; min-width: 0; height: 44px }
   .rss.done span { clip-path: none; width: auto; height: auto; right: 4.5%; top: 57px; background: var(--ink); color: var(--paper); padding: 8px; z-index: 1 }
   .sleeve { display: block; position: relative; padding-block: 40px }
   .sleeve h1 { width: 58% }
-  .record { position: absolute; width: 52%; right: -15%; top: calc(40px - 1.7vw) }
-  .sleeve p { font-size: clamp(1rem, 4.75vw, 1.5rem); margin: 8vw 0 22px }
+  .deck { position: absolute; width: 52%; right: -15%; top: calc(40px - 1.7vw) }
+  .vinyl::before { filter: blur(8px) }
+  .sleeve p { font-size: clamp(1rem, 4.75vw, 1.5rem); margin: 7vw 0 22px; text-wrap: balance }
   .listen .button { min-height: 50px; font-size: clamp(.85rem, 3.75vw, 1.07rem); padding-inline: 8px }
   .listen .button:first-child { flex: 1.55 }
   .listen .button:last-child { flex: 1 }
@@ -183,19 +270,32 @@ audio { flex: 1; min-width: 0; height: 44px }
   .cinema .external { order: 2 }
   .lists { margin: 0; display: flex; gap: 24px }
   .lists a { font-size: 1rem; border: 0; padding-block: 10px }
-  .section-title { margin-bottom: 26px }
-  .section-title h2 { width: 63% }
+  .section-title { align-items: start; flex-direction: column; gap: 20px; margin-bottom: 22px }
+  .section-title h2 { width: 74% }
+  #preference { font-size: .94rem }
   .external { font-size: .94rem }
-  .toggle { width: 46px; font-size: 17px; grid-row: span 2; align-self: start }
-  article { grid-template-columns: auto 1fr; padding: 22px 0 10px }
+  .sleeve-art { flex-basis: 80px; height: 62px }
+  .open-icon { width: 20px; height: 20px }
+  .tools { flex-wrap: wrap }
+  #seasons button { min-width: 42px; padding: 8px 13px }
+  .search { flex: 1; min-width: 156px }
+  .search input { width: 100% }
+  article { flex-direction: column; gap: 0; align-items: stretch }
+  .episode { align-items: start; padding: 21px 0 22px }
   .meta { font-size: .76rem }
-  .notes { grid-column: 2; justify-self: start; font-size: .93rem }
+  .notes { text-align: left; align-self: start; margin: -22px 0 4px calc(80px + max(16px, 2vw)); font-size: .92rem }
+  #destinations a { gap: 9px; flex-wrap: wrap }
+  #destinations small { font-size: .78rem }
   footer .wrap { flex-wrap: wrap; gap: 25px; padding-block: 32px }
   footer img { width: 155px }
-  #player .wrap { flex-wrap: wrap; gap: 0 8px }
-  #player strong { flex: 1; font-size: .93rem }
-  audio { flex-basis: 100%; order: 1; margin-top: 8px }
+}
+
+@media (max-width: 400px) {
+  .search { flex-basis: 100% }
+  .episode { gap: 12px }
+  .notes { margin-left: 92px }
 }
 @media (prefers-reduced-motion: reduce) {
-  .record { animation: none }
+  .sleeve-art::before, .open-icon { transition: none }
+  dialog[open] { animation: none }
 }
