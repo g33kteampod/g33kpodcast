@@ -7,7 +7,7 @@
   <title>G33kTeam — Podcast de tecnología en español</title>
   <meta name="description" content="IA, código y cacharros. Mira los últimos vídeos de G33kTeam y escucha los episodios del podcast en español.">
   <link rel="canonical" href="https://podcast.g33k.team/">
-  <link rel="alternate" type="application/rss+xml" title="G33kTeam" href="feed.rss">
+  <link rel="alternate" type="application/rss+xml" title="G33kTeam" href="feed.xml">
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <meta property="og:type" content="website">
@@ -22,46 +22,86 @@
   <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="site.css">
   <script defer src="site.js"></script>
+  <script defer src="vinyl.js"></script>
 </head>
 <body id="inicio">
   <svg aria-hidden="true" width="0" height="0" class="icons">
     <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
     <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 2v20l17-10z"/></symbol>
-    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="6" d="M7 3v18M17 3v18"/></symbol>
-    <symbol id="phones" viewBox="0 0 24 24"><path d="M3 16v-4a9 9 0 1 1 18 0v4M3 13h5v8H5a2 2 0 0 1-2-2zm18 0h-5v8h3a2 2 0 0 0 2-2z"/></symbol>
-    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="shuffle" viewBox="0 0 24 24"><path d="M2 5h2c6 0 8 14 14 14h3m-4-4 4 4-4 4M2 19h2c2 0 4-2 5-4m5-7c1-2 2-3 4-3h3m-4-4 4 4-4 4"/></symbol>
   </svg>
   <header>
     <nav class="wrap" aria-label="Principal">
       <a href="#inicio" class="brand"><img src="assets/brand.svg" width="365" height="64" alt="G33kTeam Podcast"></a>
+      <a href="#episodios">Episodios</a>
       <a href="#videos">Vídeos</a>
-      <a href="#audio">Audio</a>
       <a href="https://t.me/g33k_team/2" class="telegram">Telegram <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      <a class="rss" href="https://podcast.g33k.team/feed.rss"><img src="assets/rss.svg" width="17" height="17" alt=""><span aria-live="polite">RSS</span></a>
+      <a class="rss" href="https://podcast.g33k.team/feed.xml"><img src="assets/rss.svg" width="17" height="17" alt=""><span aria-live="polite">RSS</span></a>
     </nav>
   </header>
   <main>
     <section class="hero" aria-label="G33kTeam">
       <div class="wrap sleeve">
         <h1><img src="assets/g33kteam.svg" width="922" height="766" alt="G33kTeam"></h1>
-        <img class="record" src="assets/vinilo.webp" alt="" width="1440" height="1440" fetchpriority="high">
+        <div class="deck">
+          <button type="button" class="vinyl" title="Arrastra para girar el disco" aria-label="Pausar el disco" aria-describedby="gesture">
+            <img src="assets/vinilo.webp" alt="" draggable="false" width="1440" height="1440" fetchpriority="high">
+            <canvas aria-hidden="true"></canvas>
+          </button>
+          <span id="gesture" hidden>Arrastra el vinilo para girarlo o usa las flechas. Pulsa para parar o reanudar el giro. Haz doble clic o pulsa F para darle la vuelta.</span>
+        </div>
         <p>Un podcast de IA, código y cacharros.</p>
         <div class="listen">
-          <a class="button" href="#videos" id="latest"><svg aria-hidden="true"><use href="#play"/></svg>Ver último episodio</a>
-          <a class="button outline" href="#audio"><svg aria-hidden="true"><use href="#phones"/></svg>Escuchar</a>
+          <a class="button" href="https://www.youtube.com/playlist?list=UUmhVhM793njn02ArOCv3yDA" id="latest"><svg aria-hidden="true"><use href="#play"/></svg><span>Último episodio</span></a>
+          <a class="button outline" href="#episodios" id="random"><svg aria-hidden="true"><use href="#shuffle"/></svg><span>Ver todos</span></a>
         </div>
       </div>
     </section>
     <nav class="platforms" aria-label="Plataformas del podcast">
       <div class="wrap">
-        <a href="https://open.spotify.com/show/3Fl51oQt1Kec9aUAElSOn2"><img src="assets/spotify.svg" alt="">Spotify</a>
-        <a href="https://podcasts.apple.com/es/podcast/g33k-team/id1804046217"><img src="assets/apple.svg" alt="">Apple Podcasts</a>
-        <a href="https://music.amazon.es/podcasts/0d640dea-e88d-4232-b7cb-accd6f75edb7/g33k-team"><img src="assets/amazon.svg" alt="">Amazon Music</a>
-        <a href="https://www.ivoox.com/podcast-g33k-team_sq_f12575205_1.html"><img src="assets/podcast.svg" alt="">iVoox</a>
-        <a href="https://www.youtube.com/@G33KTEAM"><img src="assets/youtube.svg" alt="">YouTube</a>
+        <a data-platform="spotify" href="https://open.spotify.com/show/3Fl51oQt1Kec9aUAElSOn2"><img src="assets/spotify.svg" alt="">Spotify</a>
+        <a data-platform="apple" href="https://podcasts.apple.com/es/podcast/g33k-team/id1804046217"><img src="assets/apple.svg" alt="">Apple Podcasts</a>
+        <a data-platform="amazon" href="https://music.amazon.es/podcasts/0d640dea-e88d-4232-b7cb-accd6f75edb7/g33k-team"><img src="assets/amazon.svg" alt="">Amazon Music</a>
+        <a data-platform="ivoox" href="https://www.ivoox.com/podcast-g33k-team_sq_f12575205_1.html"><img src="assets/podcast.svg" alt="">iVoox</a>
+        <a data-platform="youtube" href="https://www.youtube.com/@G33KTEAM"><img src="assets/youtube.svg" alt="">YouTube</a>
       </div>
     </nav>
+    <section id="episodios" class="wrap archive">
+      <div class="section-title">
+        <h2><img src="assets/episodios.svg" width="825" height="118" alt="Episodios"></h2>
+        <label id="preference" hidden>Abrir en
+          <select id="platform"><option value="">Preguntar siempre</option></select>
+        </label>
+      </div>
+      <div class="tools" hidden>
+        <div id="seasons" role="group" aria-label="Temporadas">
+          <button type="button" aria-pressed="true" value="">Todos</button>
+        </div>
+        <label class="search"><svg aria-hidden="true"><use href="#search"/></svg>
+          <input type="search" placeholder="Buscar episodios" aria-label="Buscar episodios">
+        </label>
+      </div>
+      <div id="episodes"><p>Consulta los episodios en <a href="https://www.youtube.com/@G33KTEAM">YouTube</a>.</p></div>
+      <p id="empty" role="status" hidden>No hay episodios con esa búsqueda. <button type="button">Quitar filtros</button></p>
+      <button id="more" class="button outline" type="button" hidden>Más episodios</button>
+      <template id="row">
+        <article>
+          <a class="episode">
+            <span class="sleeve-art" aria-hidden="true">
+              <span class="cover"><span class="number"></span></span>
+            </span>
+            <div class="track">
+              <p class="meta"></p>
+              <h3></h3>
+            </div>
+            <svg class="open-icon" aria-hidden="true"><use href="#arrow"/></svg>
+          </a>
+          <button class="notes" type="button">Detalles</button>
+        </article>
+      </template>
+    </section>
     <section id="videos" class="videos">
       <div class="wrap cinema">
         <div>
@@ -73,26 +113,9 @@
           <a class="external" id="youtube" href="https://www.youtube.com/playlist?list=UUmhVhM793njn02ArOCv3yDA">Abrir en YouTube <svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
         <iframe title="Últimos vídeos de G33kTeam" loading="lazy"
-          src="https://www.youtube-nocookie.com/embed/videoseries?list=UUmhVhM793njn02ArOCv3yDA&amp;enablejsapi=1"
-          allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+          src="https://www.youtube-nocookie.com/embed/videoseries?list=UUmhVhM793njn02ArOCv3yDA"
+          allow="encrypted-media; picture-in-picture; fullscreen"></iframe>
       </div>
-    </section>
-    <section id="audio" class="wrap archive">
-      <div class="section-title">
-        <h2><img src="assets/episodios.svg" width="825" height="118" alt="Episodios"></h2>
-        <a class="external" href="feed.rss">Feed RSS <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-      <div id="episodes"><p>Escucha el podcast en <a href="https://open.spotify.com/show/3Fl51oQt1Kec9aUAElSOn2">Spotify</a> o <a href="https://podcasts.apple.com/es/podcast/g33k-team/id1804046217">Apple Podcasts</a>.</p></div>
-      <template id="row">
-        <article>
-          <button class="toggle" type="button"><svg aria-hidden="true"><use href="#play"/></svg></button>
-          <div class="summary">
-            <p class="meta"></p>
-            <h3></h3>
-          </div>
-          <button class="notes" type="button">Detalles</button>
-        </article>
-      </template>
     </section>
   </main>
   <footer>
@@ -105,24 +128,9 @@
     <form method="dialog"><button class="close" aria-label="Cerrar"><svg aria-hidden="true"><use href="#close"/></svg></button></form>
     <p class="meta"></p>
     <h2 id="episode-title"></h2>
-    <div id="description"></div>
-    <button class="button" id="play-details"></button>
+    <details><summary>Notas del episodio</summary><div id="description"></div></details>
+    <div id="destinations"></div>
+    <label class="remember"><input id="remember" type="checkbox" checked> Recordar mi elección en este dispositivo</label>
   </dialog>
-  <section id="player" aria-label="Reproductor de audio" hidden>
-    <div class="wrap">
-      <strong aria-live="polite"></strong>
-      <audio controls preload="none" aria-label="Audio del episodio"></audio>
-      <select aria-label="Velocidad de reproducción">
-        <option value="0.75">0,75×</option>
-        <option value="1" selected>1×</option>
-        <option value="1.25">1,25×</option>
-        <option value="1.5">1,5×</option>
-        <option value="2">2×</option>
-      </select>
-      <a download aria-label="Descargar MP3"><svg aria-hidden="true"><use href="#download"/></svg></a>
-      <button class="close" aria-label="Cerrar reproductor"><svg aria-hidden="true"><use href="#close"/></svg></button>
-    </div>
-    <p id="audio-error" role="status" hidden>No se pudo reproducir el audio. <a>Ver en YouTube</a></p>
-  </section>
 </body>
 </html>
