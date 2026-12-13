@@ -1,0 +1,201 @@
+@font-face {
+  font-family: Archivo;
+  src: url(assets/archivo.woff2) format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --ink: #171412;
+  --red: #ff462b;
+  --paper: #fff6e3;
+  --rule: 2px solid currentColor;
+  background: var(--paper);
+  color: var(--ink);
+  font: 520 100%/1.45 Archivo, sans-serif;
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, p { margin: 0 }
+img { display: block; max-width: 100%; height: auto }
+a, button { color: inherit; font: inherit; cursor: pointer; touch-action: manipulation }
+a { text-underline-offset: .2em }
+nav a, .button, .brand { text-decoration: none }
+button { padding: 0; border: 0; background: none }
+svg { width: 1.2em; height: 1.2em; stroke: currentColor; fill: none; stroke-width: 2.2 }
+.icons { position: absolute; width: 0; height: 0 }
+:focus-visible { outline: 3px dashed currentColor; outline-offset: 4px }
+.wrap { width: min(87.5%, 1300px); margin-inline: auto }
+header, .hero { background: var(--red) }
+header nav, header a, .external, .button, .listen, .platforms a, .platforms div,
+.section-title, footer .wrap, #player .wrap { display: flex; align-items: center }
+header nav {
+  min-height: 82px;
+  gap: clamp(22px, 3.2vw, 52px);
+  border-bottom: var(--rule);
+  font-weight: 720;
+  font-size: 1.06rem;
+}
+header a { min-height: 42px; gap: .38em }
+header a:hover, .platforms a:hover { text-decoration: underline }
+.brand { margin-right: auto; width: 170px }
+.telegram svg { width: 16px }
+.rss { border: var(--rule); padding: 0 16px; gap: 10px; min-width: 143px; justify-content: center }
+.rss:hover { background: var(--paper); text-decoration: none }
+
+.hero { overflow: clip }
+.sleeve {
+  display: grid;
+  grid-template-columns: 47% 50%;
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+  padding-block: clamp(44px, 4.1vw, 72px);
+}
+.sleeve h1 { width: 86%; align-self: end }
+.record {
+  grid-area: 1 / 2 / 4 / 3;
+  width: 98%;
+  justify-self: end;
+  border-radius: 50%;
+  filter: drop-shadow(0 13px 10px rgb(65 10 0 / 32%));
+  animation: spin 24s linear infinite paused;
+}
+.playing .record { animation-play-state: running }
+@keyframes spin { to { transform: rotate(1turn) } }
+.sleeve p {
+  margin: clamp(20px, 2vw, 34px) 0;
+  font-size: clamp(1.25rem, 1.95vw, 1.85rem);
+  line-height: 1.16;
+  font-weight: 650;
+  letter-spacing: -.025em;
+}
+.listen { gap: 14px; align-self: start }
+.button {
+  gap: 12px;
+  background: var(--ink);
+  color: var(--paper);
+  justify-content: center;
+  border: 2px solid var(--ink);
+  padding: 0 clamp(16px, 1.8vw, 32px);
+  min-height: clamp(52px, 4.2vw, 68px);
+  font-weight: 740;
+  font-size: clamp(1rem, 1.32vw, 1.25rem);
+  line-height: 1.1;
+}
+.outline { color: var(--ink); background: transparent }
+.button:hover { background: var(--paper); color: var(--ink) }
+.button:focus-visible { outline-color: var(--ink) }
+.platforms { border-block: var(--rule) }
+.platforms div { min-height: clamp(96px, 8.3vw, 134px); justify-content: space-between }
+.platforms a { gap: .48em; font-weight: 745; font-size: clamp(1.06rem, 1.62vw, 1.54rem); letter-spacing: -.03em }
+.platforms img { width: 1.42em; height: 1.42em }
+.videos, footer, #player { background: var(--ink); color: var(--paper) }
+.cinema, .archive { padding-block: clamp(56px, 6vw, 104px) }
+.cinema { display: grid; align-items: center; grid-template-columns: 28% 65%; justify-content: space-between }
+.cinema h2 { width: 92% }
+.cinema iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; background: #080707 }
+.lists { margin: 34px 0 26px; border-bottom: 1px solid }
+.lists a {
+  display: block;
+  padding: 15px 0;
+  border-top: 1px solid;
+  text-decoration: none;
+  font-size: 1.24rem;
+  font-weight: 690;
+}
+.lists a:hover, .lists [aria-current] { color: var(--red) }
+.lists [aria-current]::before { content: ""; display: inline-block; border: 7px solid transparent; border-left: 11px solid; margin-right: 4px }
+.external { gap: .55em; width: fit-content; font-weight: 650 }
+.external:hover { text-decoration-thickness: 2px }
+.external svg { width: 1em }
+
+.section-title, footer .wrap { justify-content: space-between }
+.section-title h2 { width: min(56%, 475px) }
+.section-title { margin-bottom: 42px }
+article {
+  border-top: var(--rule);
+  padding-block: 27px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  column-gap: clamp(16px, 2vw, 36px);
+}
+article:last-child { border-bottom: var(--rule) }
+h3 { font-weight: 725; font-size: clamp(1.25rem, 2.1vw, 2rem); letter-spacing: -.03em; line-height: 1.15; overflow-wrap: anywhere }
+.meta { font: bold .88rem/1.55 Menlo, monospace; margin-bottom: 7px; color: #594f45 }
+.toggle, .close, #player a[download] { display: grid; place-items: center }
+.toggle { width: 60px; aspect-ratio: 1; background: var(--red); border-radius: 50%; font-size: 22px }
+.toggle:hover, .toggle.active { background: var(--ink); color: var(--paper) }
+.notes { padding: 12px 0; text-decoration: underline; text-underline-offset: 4px; font-weight: 650 }
+footer .wrap { padding-block: 42px }
+footer img { width: 216px }
+footer .external img { width: 25px; filter: invert(1) }
+dialog {
+  width: min(92%, 720px);
+  max-height: 85dvh;
+  border: 0;
+  padding: clamp(22px, 4vw, 56px);
+  background: var(--paper);
+  color: var(--ink);
+}
+dialog::backdrop { background: rgb(23 20 18 / 80%) }
+body:has(dialog[open]) { overflow: hidden }
+dialog h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); line-height: 1.1 }
+dialog .close { float: right; margin: -8px -8px 0 6px }
+.close { font-size: 1.25rem; width: 42px; height: 42px }
+#description { white-space: pre-line; overflow-wrap: anywhere; margin: 24px 0; line-height: 1.6 }
+#player { position: sticky; bottom: 0; border-top: 4px solid var(--red) }
+#player .wrap { padding-block: 14px; gap: 20px }
+#player strong { width: 31%; line-height: 1.2 }
+#player select { padding: 8px; background: var(--ink); color: var(--paper); font: inherit; border: 1px solid }
+html:has(#player:not([hidden])) { scroll-padding-bottom: 155px }
+audio { flex: 1; min-width: 0; height: 44px }
+#player a[download] { width: 40px; height: 40px }
+#audio-error { padding: 0 6% 14px; text-align: center }
+
+@media (max-width: 970px) {
+  .wrap { width: 91% }
+  .sleeve { grid-template-columns: 51% 47% }
+  .listen { gap: 9px }
+  .button { padding: 0 13px; gap: 7px }
+  .cinema { grid-template-columns: 31% 65% }
+}
+@media (max-width: 760px) {
+  header nav { min-height: 65px; gap: 18px; font-size: .96rem }
+  .brand { width: min(30vw, 145px) }
+  .telegram { display: none }
+  .rss { min-width: 45px; padding: 0 10px; min-height: 38px }
+  .rss span { position: absolute; clip-path: inset(50%); height: 1px; width: 1px; overflow: hidden }
+  .rss.done span { clip-path: none; width: auto; height: auto; right: 4.5%; top: 57px; background: var(--ink); color: var(--paper); padding: 8px; z-index: 1 }
+  .sleeve { display: block; position: relative; padding-block: 40px }
+  .sleeve h1 { width: 58% }
+  .record { position: absolute; width: 52%; right: -15%; top: calc(40px - 1.7vw) }
+  .sleeve p { font-size: clamp(1rem, 4.75vw, 1.5rem); margin: 8vw 0 22px }
+  .listen .button { min-height: 50px; font-size: clamp(.85rem, 3.75vw, 1.07rem); padding-inline: 8px }
+  .listen .button:first-child { flex: 1.55 }
+  .listen .button:last-child { flex: 1 }
+  .platforms div { flex-wrap: wrap; justify-content: center; gap: 0 5vw; padding: 13px 0 }
+  .platforms a { font-size: clamp(.83rem, 3.45vw, 1.05rem); min-height: 42px }
+  .cinema { display: flex; flex-direction: column; align-items: stretch; gap: 22px }
+  .cinema>div { display: contents }
+  .cinema h2 { width: 49%; max-width: 265px }
+  .cinema iframe { order: 1 }
+  .cinema .external { order: 2 }
+  .lists { margin: 0; display: flex; gap: 24px }
+  .lists a { font-size: 1rem; border: 0; padding-block: 10px }
+  .section-title { margin-bottom: 26px }
+  .section-title h2 { width: 63% }
+  .external { font-size: .94rem }
+  .toggle { width: 46px; font-size: 17px; grid-row: span 2; align-self: start }
+  article { grid-template-columns: auto 1fr; padding: 22px 0 10px }
+  .meta { font-size: .76rem }
+  .notes { grid-column: 2; justify-self: start; font-size: .93rem }
+  footer .wrap { flex-wrap: wrap; gap: 25px; padding-block: 32px }
+  footer img { width: 155px }
+  #player .wrap { flex-wrap: wrap; gap: 0 8px }
+  #player strong { flex: 1; font-size: .93rem }
+  audio { flex-basis: 100%; order: 1; margin-top: 8px }
+}
+@media (prefers-reduced-motion: reduce) {
+  .record { animation: none }
+}
