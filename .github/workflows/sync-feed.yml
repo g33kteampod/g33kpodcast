@@ -25,10 +25,10 @@ jobs:
             scripts
             feed.xml
           sparse-checkout-cone-mode: false
-      - name: Refresh and test feed
+      - name: Test and download the audio feed from S3
         run: |
           python3 -m unittest discover -s scripts
-          python3 scripts/sync_feed.py
+          python3 scripts/fetch_feed.py
       - name: Publish changes to the existing GitHub Pages site
         env:
           GH_TOKEN: ${{ github.token }}
