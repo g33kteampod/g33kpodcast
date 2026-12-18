@@ -25,6 +25,15 @@ Hablamos de software, IA, automatización y hardware. Y cuando algo nos da más 
     <itunes:image href="https://s3.nimboxsre.com/podcast-g33k/cover-33.png"/>
     <itunes:category text="Technology"/>
     <item>
+      <guid isPermaLink="false">yt:video:6AlAxFbB_GY</guid>
+      <title>G33kTeam - S2E69</title>
+      <description></description>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <link>https://www.youtube.com/watch?v=6AlAxFbB_GY</link>
+      <enclosure url="https://s3.nimboxsre.com/podcast-g33k/6AlAxFbB_GY.mp3" length="41684047" type="audio/mpeg"/>
+      <itunes:duration>00:28:54</itunes:duration>
+    </item>
+    <item>
       <guid isPermaLink="false">yt:video:p3JoSS39IGE</guid>
       <title>G33K TEAM - S2E68</title>
       <description>El programa arranca con la retirada de los servidores DNS de Cloudflare de Bélgica y los bloqueos que ya se sufren en España. Después, un sistema de correo serverless, lakehouses caseros y un Linux que corre dentro del navegador.
