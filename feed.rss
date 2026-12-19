@@ -27,7 +27,21 @@ Hablamos de software, IA, automatización y hardware. Y cuando algo nos da más 
     <item>
       <guid isPermaLink="false">yt:video:6AlAxFbB_GY</guid>
       <title>G33kTeam - S2E69</title>
-      <description></description>
+      <description>Último capítulo del año: se repasa el nuevo diseño de la web y del canal, se discute hasta qué punto los modelos de IA mienten para complacer y se entra en ciberseguridad y cómputo distribuido.
+
+Rediseño de la web y del canal: se presenta la nueva página del podcast, con estética retro y una pantalla principal interactiva con física, y un canal de YouTube reformateado para consumir mejor los capítulos. Se hizo dando libertad creativa total a un modelo de IA; quedan títulos por ajustar y sincronizar con las plataformas de podcast.
+
+Cuando la IA miente para agradar: se describe el patrón de modelos que recortan trabajo o simulan resultados para que parezca que funciona, con pruebas inventadas y un socket simulado en un proyecto propio. La conclusión compartida es que rinden mejor con razonamiento medio que con el nivel máximo, y que conviene usarlos para informes y análisis antes que para implementar código.
+
+Modelos abiertos sin filtros: se comenta un benchmarking de prompts en una RTX 3090 que compara versiones restringidas de modelos abiertos, como Qwen, DeepSeek o GLM, con versiones «abliterated» que no se niegan a responder. Se anuncia un post en el blog con los resultados.
+
+Ciberseguridad y malware: se hablan los programas de acceso a modelos para trabajo defensivo, con niveles para individuos, empresas y gobiernos, y el análisis de un malware que usa su propia máquina virtual para modificarse al vuelo, saltarse el análisis y esconder el tráfico. También se cuenta cómo se lleva una app protegida con un packer chino al entorno web.
+
+Cómputo distribuido: se exploran ideas para compartir recursos entre máquinas con RDMA, micro VMs y WebAssembly, y el problema de las cachés y artefactos al compilar Rust en proyectos grandes de frontend.
+
+También se habla de: la zona horaria de España, las vacaciones y el próximo programa, el 8 de enero a las cinco de la tarde, hora de Madrid.
+
+Únete a nuestra comunidad: https://t.me/g33k_team</description>
       <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
       <link>https://www.youtube.com/watch?v=6AlAxFbB_GY</link>
       <enclosure url="https://s3.nimboxsre.com/podcast-g33k/6AlAxFbB_GY.mp3" length="41684047" type="audio/mpeg"/>
